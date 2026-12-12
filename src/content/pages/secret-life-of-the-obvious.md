@@ -24,7 +24,7 @@ But do fishes notice water? No, because it is all around them. Is water vital fo
 
 Indeed, there is a plenty of such manifest and meaningful things around us, on clear display, lying there on our way; some we see, but some important ones we pain to notice, and only if we turn our heads towards them with intent and rub our eyes.
 
-Insidiously, the obvious things turn invisible [1], like chameleons; those things that were around us *or with us* for a long, long time, stable, unmoving, became part of the furniture, part of the unquestioned background, of received tradition, or even part of us, self-evident, and beyond suspicion. They are like eyeglasses forgotten on the nose, not things observed but lens through which we look to everything.
+Insidiously, the obvious things turn invisible <sup><a href="#reference-1" aria-label="Reference 1">1</a></sup>, like chameleons; those things that were around us *or with us* for a long, long time, stable, unmoving, became part of the furniture, part of the unquestioned background, of received tradition, or even part of us, self-evident, and beyond suspicion. They are like eyeglasses forgotten on the nose, not things observed but lens through which we look to everything.
 
 Unfortunately, the more I neglect this obvious grown imperceptible, the more it rules my life: It distorts and shapes surreptitiously my world; or I risk to stumble unawares into it. On the other hand,  if I care to question and rediscover the load of tings obvious to me, I will wake up and navigate my little boat,  mindfully,  to a little more freedom.
 
@@ -204,7 +204,7 @@ You may need help to detect your axioms. *It is easier to observe other people�
 
 It is not necessary to be more intelligent to observe what other people do not; it is sufficient to be different; to look from a different angle, downwards or upwards, to displace the person physically – or at least mentally; this is often achieved by a different situation, position, context or role.
 
-Talk then  with alien people, if possible individuals dissimilar to you, new, not under the same spell, with different received ideas, outsiders from unfamiliar cultures or specialisations: foreigners, visitors, immigrants, consultants, beggars, revolutionaries, thieves, artists ... They do not need to be geniuses, not even more specialised than you, just different enough to notice different things, with another frame of reference; *enemies particularly can help you*, better than your friends, if as Balthasar Gracian wrote you know how to use them [2]. The condition is however that you must be able to respect those people, be modest enough and dare ask their opinion, listen to what they say without discounting their advice under the stupid reason that “they cannot help, they are not from here”. Yes, they can! You must also act contrary to the arrogant, narrow-minded custom to ask newcomers to keep their mouth shut and learn "the way we do things here" before gaining the right to speak.
+Talk then  with alien people, if possible individuals dissimilar to you, new, not under the same spell, with different received ideas, outsiders from unfamiliar cultures or specialisations: foreigners, visitors, immigrants, consultants, beggars, revolutionaries, thieves, artists ... They do not need to be geniuses, not even more specialised than you, just different enough to notice different things, with another frame of reference; *enemies particularly can help you*, better than your friends, if as Balthasar Gracian wrote you know how to use them <sup><a href="#reference-2" aria-label="Reference 2">2</a></sup>. The condition is however that you must be able to respect those people, be modest enough and dare ask their opinion, listen to what they say without discounting their advice under the stupid reason that “they cannot help, they are not from here”. Yes, they can! You must also act contrary to the arrogant, narrow-minded custom to ask newcomers to keep their mouth shut and learn "the way we do things here" before gaining the right to speak.
 
 You may not have those valuable fresh strangers around; then it is you who can go – with due prudence - far away to alien places or to unusual, unfamiliar environments which you find if you care even next door. You would experience what people see in you and what you see different in them. Travellers grow wiser. Some of them.
 
@@ -249,11 +249,14 @@ In an important situation, seek out which facts and knowledge beyond doubt are a
 
 Such reasoning, if your brain can take it without a big headache, will surprise you and may change your life; it will do the same to other people, so do not expect them to be friendly while you are playing with fire and with radical change in their worldview.
 
-                                                                                                                  © 2012  Ioan Tenner & Daniel Tenner
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+© 2012  Ioan Tenner & Daniel Tenner
 
-[1] "The aspects of things that are most important for us are hidden because of their simplicity and familiarity. (One is unable to notice some-thing because it is always before one’s eyes.) The real foundations of their inquiry do not strike people at all. Unless that fact has at some time struck them. And this means: we fail to be struck by what, once seen, is most striking and most powerful." — Wittgenstein, Ludwig, Philosophical Investigations,Tr. G. E. M. Anscombe, P. M. S. Hacker and Joachim Schulte, Blackwell Publishing Ltd, Chichester, 2009, #129
+---
 
-[2] Gracian Balthasar, The Art of Worldly Wisdom, (Tr Joseph Jacobs) MACMILLAN AND CO, London, N.Y., 1904, p 49: Ixxxiv "Make use of your Enemies... A wise man gets more use from his enemies than a fool from his friends. Their ill-will often levels mountains of difficulties which one would otherwise not face. ... The wise will turn ill-will into a mirror ..."
+### References
+
+1. <a id="reference-1"></a>"The aspects of things that are most important for us are hidden because of their simplicity and familiarity. (One is unable to notice some-thing because it is always before one’s eyes.) The real foundations of their inquiry do not strike people at all. Unless that fact has at some time struck them. And this means: we fail to be struck by what, once seen, is most striking and most powerful." — Wittgenstein, Ludwig, Philosophical Investigations,Tr. G. E. M. Anscombe, P. M. S. Hacker and Joachim Schulte, Blackwell Publishing Ltd, Chichester, 2009, #129
+
+2. <a id="reference-2"></a>Gracian Balthasar, The Art of Worldly Wisdom, (Tr Joseph Jacobs) MACMILLAN AND CO, London, N.Y., 1904, p 49: Ixxxiv "Make use of your Enemies... A wise man gets more use from his enemies than a fool from his friends. Their ill-will often levels mountains of difficulties which one would otherwise not face. ... The wise will turn ill-will into a mirror ..."
 
 ---
