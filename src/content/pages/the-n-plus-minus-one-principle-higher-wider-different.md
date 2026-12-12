@@ -32,7 +32,7 @@ The flow of mind is not only something that just happens *to* us and a response 
 
 We have the reflexive might of the person, of “I” born from life and mind; to be aware that we *are*and of what we *do*and why, from what cause or with which purpose. We travel  to and from from past to future, or from grandiose infinity and abstraction to the infinitely small. This opens an ability to observe ourselves and our context with detachment, as if from above or to question the very roots and causes of that which seems obvious and beyond our means at first sight.
 
-Human consciousness and imagination are a loss of innocence and simplicity but this godly juice of the forbidden fruit of knowing allows us - as agents\* - to understand where we are, in a way that enables us to take distance and freedom from that place. Thus we gain some lever to act, some source to create that which is not given. We can start something new. We can change a situation.
+Human consciousness and imagination are a loss of innocence and simplicity but this godly juice of the forbidden fruit of knowing allows us - as agents<sup><a href="#reference-star-1">&#42;</a></sup> - to understand where we are, in a way that enables us to take distance and freedom from that place. Thus we gain some lever to act, some source to create that which is not given. We can start something new. We can change a situation.
 
 **I like to give a name to the readiness to consider all things differently, from the next higher, wider, or – on the contrary - deeper level: "****The n±1 principle****".**​
 
@@ -166,7 +166,7 @@ An act of speech can alter fact and change the course of action.
 
                                                                                                               \*
 
-Here is a second “joke” of the kind that can endanger a dynasty, related in Roman times by Macrobius [1] and retold later about Austro-Hungarian royalty:
+Here is a second “joke” of the kind that can endanger a dynasty, related in Roman times by Macrobius <sup><a href="#reference-1">1</a></sup> and retold later about Austro-Hungarian royalty:
 
 *A Roman Emperor visiting the provinces, observed in the crowd a youngster resembling quite amazingly to himself. Amused, he asked leaning on his horse:*
 
@@ -178,9 +178,9 @@ Here is a second “joke” of the kind that can endanger a dynasty, related in 
 
 The chronicle of Alexander the Great provides two other traditional examples (or anecdotes) of breaking the mould, exemplary for their logical nerve:
 
-F*or his conquest of Asia, Alexander needed an auspicious prophecy from Delphi, the spiritual authority of the day. Arriving to the temple at the wrong time he was told by the Pythia that Apollo was not available that day. At this, he dragged the seeress by her hair to the tripod shouting that for him there was always time. The frightened Pythia exclaimed, no doubt to appease him: "You are invincible my son!" To this Alexander said: "O, voice of Apollo, this is the prophecy I needed!" taking the words for the message of the god as it suited him. [2]
+F*or his conquest of Asia, Alexander needed an auspicious prophecy from Delphi, the spiritual authority of the day. Arriving to the temple at the wrong time he was told by the Pythia that Apollo was not available that day. At this, he dragged the seeress by her hair to the tripod shouting that for him there was always time. The frightened Pythia exclaimed, no doubt to appease him: "You are invincible my son!" To this Alexander said: "O, voice of Apollo, this is the prophecy I needed!" taking the words for the message of the god as it suited him. <sup><a href="#reference-2">2</a></sup>
 
-At Gordium, the same Alexander was confronted with the legendary Phrygian Knot, said to be undone only by the one who would conquer Asia. Countless contenders were known to have unsuccessfully tackled that entangled maze. Alexander quickly and brutally reinterpreted the task and simply chopped the knot. "...when it was thus smitten many ends were to be seen"* [3] He was certainly not shy to reinterpret things.
+At Gordium, the same Alexander was confronted with the legendary Phrygian Knot, said to be undone only by the one who would conquer Asia. Countless contenders were known to have unsuccessfully tackled that entangled maze. Alexander quickly and brutally reinterpreted the task and simply chopped the knot. "...when it was thus smitten many ends were to be seen"* <sup><a href="#reference-3">3</a></sup> He was certainly not shy to reinterpret things.
 
 <figure>
   <img src="/assets/uploads/3/4/4/7/3447575/n-1chess_orig.jpg" alt="Picture">
@@ -188,12 +188,17 @@ At Gordium, the same Alexander was confronted with the legendary Phrygian Knot, 
 </figure>
 
 ​
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-\* Agent -person who acts, who can initiate new things
+---
+
+## References
+
+<span id="reference-star-1">&#42;</span> Agent -person who acts, who can initiate new things
+
 ​
-[1] In the original the Macrobius dialogue goes: 'Dic mihi, adulexcens, fuit aliquando mater tua Romae? Negavit ille nec contentus adjecit: "Sed pater meus saepe." (Saturnaliorum conviviorum libri septem) Ref: John Wardroper, Jest upon jest: a selection from the jestbooks and collections of merry tales published from the reign of Richard III to George III, Taylor & Francis, 1970
 
-[2] Plutarch: “And now, wishing to consult the god concerning the expedition against Asia, he went to Delphi; and since he chanced to come on one of the inauspicious days, when it is not lawful to deliver oracles, in the first place he sent a summons to the prophetess. And when she refused to perform her office and cited the law in her excuse, he went up himself and tried to drag her to the temple, whereupon, as if overcome by his ardour, she said: "Thou art invincible, my son!" On hearing this, Alexander said he desired no further prophecy, but had from her the oracle which he wanted.” (Plutarch, Alexander 14 The Parallel Lives by Plutarch published in Vol. VII  of the Loeb Classical Library edition, 1919  )
+<span id="reference-1">1.</span> In the original the Macrobius dialogue goes: 'Dic mihi, adulexcens, fuit aliquando mater tua Romae? Negavit ille nec contentus adjecit: "Sed pater meus saepe." (Saturnaliorum conviviorum libri septem) Ref: John Wardroper, Jest upon jest: a selection from the jestbooks and collections of merry tales published from the reign of Richard III to George III, Taylor & Francis, 1970
 
-[3] Plutarch’s text: “After this, he overpowered such of the Pisidians as had offered him resistance, and subdued Phrygia; and after he had taken the city of Gordium, reputed to have been the home of the ancient Midas, he saw the much-talked of waggon bound fast to its yoke with the bark of the cornel-tree, and heard a story confidently told about it by the Barbarians, to the effect that whosoever loosed the fastening was destined to become king of the whole world. Well, then, most writers say that since the fastenings had their ends concealed, and were intertwined many times in crooked coils, Alexander was at a loss how to proceed, and finally loosened the knot by cutting it through with his sword, and that when it was thus smitten many ends were to be seen. But Aristobulus says that he undid it very easily, by simply taking out the so called "hestor," or pin, of the waggon-pole, by which the yoke-fastening was held together, and then drawing away the yoke. .” ( Plutarch, Alexander 18 The Parallel Lives by Plutarch published in Vol. VII  of the Loeb Classical Library edition, 1919 )
+<span id="reference-2">2.</span> Plutarch: “And now, wishing to consult the god concerning the expedition against Asia, he went to Delphi; and since he chanced to come on one of the inauspicious days, when it is not lawful to deliver oracles, in the first place he sent a summons to the prophetess. And when she refused to perform her office and cited the law in her excuse, he went up himself and tried to drag her to the temple, whereupon, as if overcome by his ardour, she said: "Thou art invincible, my son!" On hearing this, Alexander said he desired no further prophecy, but had from her the oracle which he wanted.” (Plutarch, Alexander 14 The Parallel Lives by Plutarch published in Vol. VII  of the Loeb Classical Library edition, 1919  )
+
+<span id="reference-3">3.</span> Plutarch’s text: “After this, he overpowered such of the Pisidians as had offered him resistance, and subdued Phrygia; and after he had taken the city of Gordium, reputed to have been the home of the ancient Midas, he saw the much-talked of waggon bound fast to its yoke with the bark of the cornel-tree, and heard a story confidently told about it by the Barbarians, to the effect that whosoever loosed the fastening was destined to become king of the whole world. Well, then, most writers say that since the fastenings had their ends concealed, and were intertwined many times in crooked coils, Alexander was at a loss how to proceed, and finally loosened the knot by cutting it through with his sword, and that when it was thus smitten many ends were to be seen. But Aristobulus says that he undid it very easily, by simply taking out the so called "hestor," or pin, of the waggon-pole, by which the yoke-fastening was held together, and then drawing away the yoke. .” ( Plutarch, Alexander 18 The Parallel Lives by Plutarch published in Vol. VII  of the Loeb Classical Library edition, 1919 )

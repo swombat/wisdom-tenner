@@ -24,7 +24,7 @@ so imagination recognises the infinite by not understanding it..."
 (Michel de Montaigne)
 
 
-I was captivated by paradoxes from my childhood\*. They looked to me like a mysterious, exotic realm of subtle thought and wit, which I hoped to understand and master one day. Like good humour, paradoxes made me think. It appeared that our mind can create impossible things. I liked them. I also observed that other people disliked them; paradoxes were received with suspicion or derision by many people. Paradox was considered something unbecoming and I wondered why. My interest and my gradual discovery of paradox grew from this opposition.
+I was captivated by paradoxes from my childhood<sup><a href="#reference-star">&#42;</a></sup>. They looked to me like a mysterious, exotic realm of subtle thought and wit, which I hoped to understand and master one day. Like good humour, paradoxes made me think. It appeared that our mind can create impossible things. I liked them. I also observed that other people disliked them; paradoxes were received with suspicion or derision by many people. Paradox was considered something unbecoming and I wondered why. My interest and my gradual discovery of paradox grew from this opposition.
 
                                                                                                                     \*
 
@@ -44,20 +44,20 @@ In the following lines I will rather consider what happens when we meet **things
 
  **What logical paradoxes are and how they work**
 
-Paradoxes are usually considered a concern reserved to philosophers, Philosophers invented paradoxes and then worked hard to solve them and get rid of them. Akin logical “bugs”, like aporias, dilemmas (1)  ironies or antinomies (2),  were treated in the same way, like logical vermin.
+Paradoxes are usually considered a concern reserved to philosophers, Philosophers invented paradoxes and then worked hard to solve them and get rid of them. Akin logical “bugs”, like aporias, dilemmas<sup><a href="#reference-1">1</a></sup>  ironies or antinomies<sup><a href="#reference-2">2</a></sup>,  were treated in the same way, like logical vermin.
 
 They define paradox as, for an example:
-“an argument which seems to justify a self-contradictory conclusion by using valid deductions from acceptable premises.” (3)
+“an argument which seems to justify a self-contradictory conclusion by using valid deductions from acceptable premises.”<sup><a href="#reference-3">3</a></sup>
 
-“A paradox is an argument that derives or appears to derive an absurd conclusion by rigorous deduction from obviously true premises.” (4)
+“A paradox is an argument that derives or appears to derive an absurd conclusion by rigorous deduction from obviously true premises.”<sup><a href="#reference-4">4</a></sup>
 
-I would retain from this that a logical paradox creates its own world, impeccable in form, but makes it impossible in meaning. Being self referential, it is waterproof to rational sense (5) and to external evidence.
+I would retain from this that a logical paradox creates its own world, impeccable in form, but makes it impossible in meaning. Being self referential, it is waterproof to rational sense<sup><a href="#reference-5">5</a></sup> and to external evidence.
 
 We can observe that logical-mathematical paradoxes are defined by a few features (contradiction, self reference or circularity, absurd coexistence of truth and false…) appearing in a thought process, usually deduction: the development of an argument from premises to conclusion.
 
 Logicians are concerned by what paradoxes are and what they mean for Reason. Their main effort is to find the fault in them and – as I said - to solve it. This negative attitude is understandable. For the logicians, paradoxes announce danger, pain and paradigm shifts. Disorder and insecurity of truth loom above the reassuring world of Reason.
 
-As W.V.O. Quine explained: “The argument that sustains a paradox may expose the absurdity of a buried premiss or of some preconception previously reckoned as central to physical theory, to mathematics or to the thinking process. Catastrophe may lurk, therefore, in the most innocent-seeming paradox. More than once in history the discovery of paradox has been the occasion for major reconstruction at the foundation of thought.”(6)
+As W.V.O. Quine explained: “The argument that sustains a paradox may expose the absurdity of a buried premiss or of some preconception previously reckoned as central to physical theory, to mathematics or to the thinking process. Catastrophe may lurk, therefore, in the most innocent-seeming paradox. More than once in history the discovery of paradox has been the occasion for major reconstruction at the foundation of thought.”<sup><a href="#reference-6">6</a></sup>
 
                                                                                                                    \*
 
@@ -65,7 +65,7 @@ By valuing paradox I seem to go against a healthy rejecting attitude very respec
 
 “(a) Accept the conclusion as a last resort... but explain why it seems unacceptable ;
 (b) Reject the reasoning as faulty;
-(c) Reject one or several premises, explaining why they seemed acceptable.” (dissolve them, see them as ignorance, etc..)  (6a)
+(c) Reject one or several premises, explaining why they seemed acceptable.” (dissolve them, see them as ignorance, etc..)<sup><a href="#reference-6a">6a</a></sup>
 If nothing else works, consider changing the frame of reference: classes, indexicality, self-reference and so on, just do not give up (*I'm kidding*).
 
 But I do not believe that paradox exists only in the high spheres of logic and metaphysics. I grasp paradox within my own experience. As an uninhibited pragmatist and “psycho-logician” addicted to experience lived, I need to observe three more less logical but *de facto* things people use to do:
@@ -97,15 +97,15 @@ b: a *self-contradictory statement* that at first seems true
 c: an argument that apparently *derives self-contradictory conclusions by valid deduction from acceptable premises*
 3: *something or someone with seemingly contradictory qualities or phases*.” (Merriam-Webster, 1994)
 
-I observe that the defining features are, in this wider sense, features that strike *us* when we meet paradoxes: unexpectedness, differing from common opinion on the subject matter, surprising method or conclusion, being unbelievable, amazement, absurdity, consternation, contradiction but also…the potential to express the complexity of truth (7) and wisdom, as they appear to us in "real life".
+I observe that the defining features are, in this wider sense, features that strike *us* when we meet paradoxes: unexpectedness, differing from common opinion on the subject matter, surprising method or conclusion, being unbelievable, amazement, absurdity, consternation, contradiction but also…the potential to express the complexity of truth<sup><a href="#reference-7">7</a></sup> and wisdom, as they appear to us in "real life".
 
 As a consequence, the public concern could be more discerning than just finding the errors and reducing paradoxes to accepted knowledge.
 
-It may in fact be interesting, instead of finding error, to examine all shocking newness on merit. In the sixteenth century many people spoke of the Earth’s motion as the paradox of Copernicus and Galileo (8). Quite often, in common place terms, one man’s clear idea is another man’s paradox (especially when the one man’s idea is new).
+It may in fact be interesting, instead of finding error, to examine all shocking newness on merit. In the sixteenth century many people spoke of the Earth’s motion as the paradox of Copernicus and Galileo<sup><a href="#reference-8">8</a></sup>. Quite often, in common place terms, one man’s clear idea is another man’s paradox (especially when the one man’s idea is new).
 
-A moral philosopher like S. G. Stent, finds that paradoxes are generated by our rational faculty in domains where rationality tests its limits and deep truth is sought; free will vs. determinism, soul, moral responsibility...(9)  **I find this idea of testing the limits intriguing and fascinating too.**
+A moral philosopher like S. G. Stent, finds that paradoxes are generated by our rational faculty in domains where rationality tests its limits and deep truth is sought; free will vs. determinism, soul, moral responsibility...<sup><a href="#reference-9">9</a></sup>  **I find this idea of testing the limits intriguing and fascinating too.**
 
-It may be worth, besides the hunting for precision, which is too often a surrogate of truth (10) and for certainty, which is not of this world, to uncover, disguised in paradoxes (11),  some hidden occasion to learn and to be wiser. I believe that wisdom – which is for me the person-centred, good sense, shared understanding of knowledge and experience – must often be expressed in the form of paradox. Its complexity requires the gamble of contradiction and the prudent discerning of obscure formulation.
+It may be worth, besides the hunting for precision, which is too often a surrogate of truth<sup><a href="#reference-10">10</a></sup> and for certainty, which is not of this world, to uncover, disguised in paradoxes<sup><a href="#reference-11">11</a></sup>,  some hidden occasion to learn and to be wiser. I believe that wisdom – which is for me the person-centred, good sense, shared understanding of knowledge and experience – must often be expressed in the form of paradox. Its complexity requires the gamble of contradiction and the prudent discerning of obscure formulation.
 
 The impression they give, of surprise and absurdity, makes paradoxes (or appearing to be paradoxical) a familiar ingredient of ridicule and of jokes – the pun that provokes laughing. In this wider cultural meaning, paradox is then a recipient or a vehicle of esprit de finesse and of humour.
 
@@ -155,11 +155,11 @@ Image paradoxes typically called optical illusions are coercing the spectator (o
 
 This is not only amazing and beautiful. It is challenging; I also found those images eye-opening. I used such optical and other illusions to help people learn with their own eyes that seeing is not always believing. There are few such ostensive means to persuade one to become more critical with the obvious.
 
-Literature is another source of paradoxes (12). Writers like Franz Kafka and George Orwell exposed entire totalitarian dystopias were words mean their contrary and where people are damned if they do and also damned if they don’t. Jonathan Swift, George Bernard Shaw, H.G. Wells with his time machine, Oscar Wilde ("Those who try to lead the people can only do so by following the mob”), Lewis Carroll, Joseph Heller (Catch 22) are a few examples of literature rich in highly meaningful paradox.
+Literature is another source of paradoxes<sup><a href="#reference-12">12</a></sup>. Writers like Franz Kafka and George Orwell exposed entire totalitarian dystopias were words mean their contrary and where people are damned if they do and also damned if they don’t. Jonathan Swift, George Bernard Shaw, H.G. Wells with his time machine, Oscar Wilde ("Those who try to lead the people can only do so by following the mob”), Lewis Carroll, Joseph Heller (Catch 22) are a few examples of literature rich in highly meaningful paradox.
 
 Private and corporate lives are crawling with the absurdity of political correctness, double-talk, perverse effects, vicious circles and structural contradictions. Aren’t all these paradoxical? Paradoxes that appear as dissonant structures of people and contradictory, self-defeating relationships?
 
-Situational and organisational paradoxes are less studied scientifically, at least by the end of the twentieth century (or I do not know enough about that study). An investigation of organisational paradoxes identified eleven of them: stability vs. change, empowerment vs. control, people focus vs. organisation focus, consistency vs. flexibility, internal vs. external, narrow vs. large picture, means vs. ends, soft vs. hard, individual vs. group, words vs. actions and trust vs. mistrust (13). Some of them may be structural or they stem from the self-fulfilling prophecy or compelling paradigm of a founding father. Such paradox will re-create itself for a long time before being exposed as utopia or dystopia. Others are, I think, “ways to hell paved by good intentions”, group-think and perverse effects of cultural bias and politically correct hypocrisy in big organisations.
+Situational and organisational paradoxes are less studied scientifically, at least by the end of the twentieth century (or I do not know enough about that study). An investigation of organisational paradoxes identified eleven of them: stability vs. change, empowerment vs. control, people focus vs. organisation focus, consistency vs. flexibility, internal vs. external, narrow vs. large picture, means vs. ends, soft vs. hard, individual vs. group, words vs. actions and trust vs. mistrust<sup><a href="#reference-13">13</a></sup>. Some of them may be structural or they stem from the self-fulfilling prophecy or compelling paradigm of a founding father. Such paradox will re-create itself for a long time before being exposed as utopia or dystopia. Others are, I think, “ways to hell paved by good intentions”, group-think and perverse effects of cultural bias and politically correct hypocrisy in big organisations.
 
 A whole political system can become a paradoxical one in which, as my mother - a historian - used to jest, even “the past is most difficult to foresee” because it will be continually falsified to fit current dogma. Under totalitarian tyranny – right or left - contradiction is carefully cultivated between thought, speech and action. In such worlds good is bad, truth is lie, freedom is submission, ugly is beautiful, soldiers fight against war and everybody is born a sinner and a suspect, doomed to prove his innocence forever. Orwell and Kafka and Soljenitzin describe such tyrannies at their extreme.
 
@@ -202,7 +202,7 @@ The same applies to the other end, so to say, of our usual lack of critical thin
 
 The paradoxical way of compelling one to reconsider the “obvious” is one of the rare means to access the strongholds of the mind.
 
-If what I claim is true it means that we have here a tool to detect that which we do not know or cannot conceive or never considered critically. Allow me the metaphor: I call it a *philosopher’s stone of critical thinking* (14).
+If what I claim is true it means that we have here a tool to detect that which we do not know or cannot conceive or never considered critically. Allow me the metaphor: I call it a *philosopher’s stone of critical thinking*<sup><a href="#reference-14">14</a></sup>.
 
                                                                                                                                                                   \*
 
@@ -264,11 +264,11 @@ Paradox is fascinating as an instance of *learning from not understanding*.
 
 Carefully administered, the puzzlement induced by paradoxes enables me and the people I work with, to detect things beyond the field of what we already conceive: *“Just as sight recognises darkness by the experience of not seeing, so imagination recognises the infinite by not understanding it.”* (Proclus Lycius, 412-485 AD, A Commentary on the First Book of Euclid's Elements).
 
-I realise that this is quite a strong statement, laden with metaphor. I do not intend to appear mystical. The fact is that this observation seems to work. I believe that understanding and using paradoxes allows a practical approach to our inner limitations, structural or caused by ready-judged ideas, stubborn received beliefs about undecidable issues, unshakeable values and other convictions, too deep or too obvious to be a likely subject of critical discussion. I will take an example from my experience (15) :
+I realise that this is quite a strong statement, laden with metaphor. I do not intend to appear mystical. The fact is that this observation seems to work. I believe that understanding and using paradoxes allows a practical approach to our inner limitations, structural or caused by ready-judged ideas, stubborn received beliefs about undecidable issues, unshakeable values and other convictions, too deep or too obvious to be a likely subject of critical discussion. I will take an example from my experience<sup><a href="#reference-15">15</a></sup> :
 
 **How I teach by confusing people**
 
-One of my favourite classroom koans in a course of wisdom (which I disguised for many years as a “Management” course) was to lure the participants into an exercise of inventing “things impossible to imagine”. It was an exercise of creativity (16)  which I dubbed “a can opener for the mind”.
+One of my favourite classroom koans in a course of wisdom (which I disguised for many years as a “Management” course) was to lure the participants into an exercise of inventing “things impossible to imagine”. It was an exercise of creativity<sup><a href="#reference-16">16</a></sup>  which I dubbed “a can opener for the mind”.
 
 First I would ask several groups to compete in inventing as many possible things one can do with “bricks”.
 
@@ -308,11 +308,11 @@ Acquaintanceship with paradox helps here too, by developing the states of mind f
 Things that are truly new appear paradoxical. I believe that this is because they are “out of the system” of our current understanding. In fact, change itself, when it is not of our mind size, is often paradoxical to our perception: if change is too small or too huge, too fast or too slow, too unimportant or too important, too far away or too close to us – we cannot perceive it or cannot respond to it. To navigate change and to create newness
 one must be at ease with the unfamiliar and the contradictory instead of becoming defensive or hysterical.
 
-People whose occupation is to bring newness and help change to happen must learn to live with the unknown, the uncontrolled and even with the irrational, untamed for a while (17). They must be able to function even in a state of perplexity. To cope with the never-ending surprise of our fast changing world, familiarity with paradox is a necessary companion. Someone mentally accustomed to live in cohabitation with vagueness, com¬plexity, ambiguity, contradiction suspended, able to survive not understanding, is better prepared to produce something else and to cope with newness.
+People whose occupation is to bring newness and help change to happen must learn to live with the unknown, the uncontrolled and even with the irrational, untamed for a while<sup><a href="#reference-17">17</a></sup>. They must be able to function even in a state of perplexity. To cope with the never-ending surprise of our fast changing world, familiarity with paradox is a necessary companion. Someone mentally accustomed to live in cohabitation with vagueness, com¬plexity, ambiguity, contradiction suspended, able to survive not understanding, is better prepared to produce something else and to cope with newness.
 
 Learning to live with some things unknown instead of compulsively trying to reduce them to something already controlled is a key to governing change.
 
-I derive from this friendly, non defensive attitude to the unknown, a practice of strategy of surprise in the terms of James Carse who suggests “preparing for surprise”, to complete our customary “preparing against surprise” (18).  Preparing for surprise means to become accustomed with the idea that surprises – surges of the unknown - are inevitable; there are ways to respond to them rationally and optimally to overcome the biological enmity to surprise hard-wired in our species.
+I derive from this friendly, non defensive attitude to the unknown, a practice of strategy of surprise in the terms of James Carse who suggests “preparing for surprise”, to complete our customary “preparing against surprise”<sup><a href="#reference-18">18</a></sup>.  Preparing for surprise means to become accustomed with the idea that surprises – surges of the unknown - are inevitable; there are ways to respond to them rationally and optimally to overcome the biological enmity to surprise hard-wired in our species.
 
                                                                                            \*
 
@@ -349,9 +349,11 @@ The blind man started off with the lantern and before he had walked very far a p
 “Why don’t you look out where you walk? Can’t you see my lantern?” said the blind man.
 “How could I? Your candle has burned out while you walked, my poor man,” answered the stranger.*
 
-\_\_\_\_\_\_\_\_\_
+---
 
-\* Raymond Smullyan, Professor of Mathematical Logic and part-time magician, writes of an incident he experienced when six years old. It was so intriguing that the child would remember it for all of his life:
+## References
+
+<span id="reference-star">&#42;</span> Raymond Smullyan, Professor of Mathematical Logic and part-time magician, writes of an incident he experienced when six years old. It was so intriguing that the child would remember it for all of his life:
 
 “It was the first of April 1925. He was sick in bed with grippe. His elder brother, Emile has told him that morning: “Well, Raymond, today is April Fool’s Day and I will fool you as you have never been fooled before!” Raymond waited all day long for this wonderful surprise. Nothing happened. Late that night, his mother asked him: “Raymond, why don’t you go to sleep?” “I am waiting for Emile to fool me.” Mother turned to Emile and asked him to keep promise and fool the child. This dialogue ensued:
 
@@ -367,44 +369,44 @@ Raymond:? ” \*
 This is a paradox in the literal tradition of the Greek word (which means etymologically “beyond expectations” or contrary to accepted opinion). It is a variant of the “announced surprise inspection” or “unexpected examination” (of the kind: “*this week, you will have an unannounced inspection*”). One could find a similar pattern in a note you will read in a bus station, announcing that “*The last bus of today will not come*”. (Raymond, What is the Name of This Book, 1985)
 
 
-(1) di.lem.ma 1: an argument presenting two or more equally conclusive alternatives against an opponent 2 a: a usually undesirable or unpleasant choice... b: a situation involving such a choice ... 3 a: a problem involving a difficult choice... b: a difficult or persistent problem... What is distressing or painful about a dilemma is having to make a choice one does not want to make. (c) 1994 Merriam-Webster, Inc.
+<span id="reference-1">1.</span> di.lem.ma 1: an argument presenting two or more equally conclusive alternatives against an opponent 2 a: a usually undesirable or unpleasant choice... b: a situation involving such a choice ... 3 a: a problem involving a difficult choice... b: a difficult or persistent problem... What is distressing or painful about a dilemma is having to make a choice one does not want to make. (c) 1994 Merriam-Webster, Inc.
 
-(2) Antinomy: a contradiction between two apparently equally valid principles or between inferences correctly drawn from such principles 2: a fundamental and apparently irresolvable conflict or contradiction. (c) 1994 Merriam-Webster, Inc.
+<span id="reference-2">2.</span> Antinomy: a contradiction between two apparently equally valid principles or between inferences correctly drawn from such principles 2: a fundamental and apparently irresolvable conflict or contradiction. (c) 1994 Merriam-Webster, Inc.
 
-(3)  Nicholas Bunnin and E. P. Tsui-James,  The Blackwell Companion to Philosophy,
+<span id="reference-3">3.</span>  Nicholas Bunnin and E. P. Tsui-James,  The Blackwell Companion to Philosophy,
 http://www.blackwellpublishers.co.uk/scripts/webbooke.idc?
 ISBN=063118788X
 
-(4)  Van McGee in Encyclopedia of Philosophy, Macmillan, Detroit.., 2006, p 514
+<span id="reference-4">4.</span>  Van McGee in Encyclopedia of Philosophy, Macmillan, Detroit.., 2006, p 514
 
-(5)  Some philosophers like B. Russell proposed special conditions to rule them illegitimate, but this is not our concern here. What I find of great practical value in the usage of paradox is Russell's instigation that we must move out and above it to solve it.
+<span id="reference-5">5.</span>  Some philosophers like B. Russell proposed special conditions to rule them illegitimate, but this is not our concern here. What I find of great practical value in the usage of paradox is Russell's instigation that we must move out and above it to solve it.
 
-(6)  "Paradox," Scientific American, 206 (1962) in Suber P., The Paradox of Self-Amendment, Peter Lang Publishing, 1990)
+<span id="reference-6">6.</span>  "Paradox," Scientific American, 206 (1962) in Suber P., The Paradox of Self-Amendment, Peter Lang Publishing, 1990)
 
-(6a)  Sainsbury, R.,M., Paradoxes,(3rd ed.) Cambridge U.P., Cambridge, 2009 passim  (ex; p.47, 48, 49, 51, 54, 56 )
+<span id="reference-6a">6a.</span>  Sainsbury, R.,M., Paradoxes,(3rd ed.) Cambridge U.P., Cambridge, 2009 passim  (ex; p.47, 48, 49, 51, 54, 56 )
 
-(7)  Niels Bohr (1949) said that there are two kinds of truth: To the one kind belong statements so simple and clean that the opposite assertion obviously could not be defended. The other kind, the so-called "deep truths" are statements whose opposite also contains deep truth." Bohr, N., (1949). Discussion with Einstein on Epistemological Problems in Atomic Physics. In Albert Einstein: Philosopher-Scientist, Evanston: Library of Living Philosophers, Inc., V.5, p 199
+<span id="reference-7">7.</span>  Niels Bohr (1949) said that there are two kinds of truth: To the one kind belong statements so simple and clean that the opposite assertion obviously could not be defended. The other kind, the so-called "deep truths" are statements whose opposite also contains deep truth." Bohr, N., (1949). Discussion with Einstein on Epistemological Problems in Atomic Physics. In Albert Einstein: Philosopher-Scientist, Evanston: Library of Living Philosophers, Inc., V.5, p 199
 
-(8)  De Morgan, Augustus, A budget of paradoxes, London Longmans, Green, 1872, p.2, 5
+<span id="reference-8">8.</span>  De Morgan, Augustus, A budget of paradoxes, London Longmans, Green, 1872, p.2, 5
 
-(9)  Stent, G., S., Paradoxes of Free Will, American Philosophical Society, Philadelphia, 2002
+<span id="reference-9">9.</span>  Stent, G., S., Paradoxes of Free Will, American Philosophical Society, Philadelphia, 2002
 
-(10)  For, precision is not truth, as Henri Matisse said so well.
+<span id="reference-10">10.</span>  For, precision is not truth, as Henri Matisse said so well.
 
-(11)  For an example, a verse from the Tao te-ching like: “The Tao that can be told is not the eternal Tao./The name that can be named is not the eternal name.” is nothing but a paradox for too many people.
+<span id="reference-11">11.</span>  For an example, a verse from the Tao te-ching like: “The Tao that can be told is not the eternal Tao./The name that can be named is not the eternal name.” is nothing but a paradox for too many people.
 
-(12)  Cleanth Brooks concludes an analysis of paradox in literature by claiming that the only way some ideas can be expressed is through paradox.
+<span id="reference-12">12.</span>  Cleanth Brooks concludes an analysis of paradox in literature by claiming that the only way some ideas can be expressed is through paradox.
 
-(13)  Horrigan L., M., A paradox Base Approach to the Study and Practice Of Organisational Change, Griffith Univ. 2005
+<span id="reference-13">13.</span>  Horrigan L., M., A paradox Base Approach to the Study and Practice Of Organisational Change, Griffith Univ. 2005
 
-(14)  I mean by critical thinking that thinking which examines everything, not only our own thinking.
+<span id="reference-14">14.</span>  I mean by critical thinking that thinking which examines everything, not only our own thinking.
 
-(15)  My favourite and simplest way of using paradox to make the unknown visible in everyday life is to reduce things to the absurd or even better to amplify a subject at hand to the absurd by imagining “total victory”.
+<span id="reference-15">15.</span>  My favourite and simplest way of using paradox to make the unknown visible in everyday life is to reduce things to the absurd or even better to amplify a subject at hand to the absurd by imagining “total victory”.
 
-(16)  In fact it is an exercise for increasing freedom in the mind by means of unfettered thinking - the ability to expand the field and the number of choices we conceive.
+<span id="reference-16">16.</span>  In fact it is an exercise for increasing freedom in the mind by means of unfettered thinking - the ability to expand the field and the number of choices we conceive.
 
-(17)  I found useful to apply this tool in change management consulting and in adult education. Certainly, far from being my invention, this artifice is ancient. For several thousands of years the Sufi, Tao and Zen ideas were perpetuated in apprentices’ minds by means of amazing allegories and unanswerable questions. I guess that the Greek sophists, Heraclitus, Socrates and the Talmudists did the same.
+<span id="reference-17">17.</span>  I found useful to apply this tool in change management consulting and in adult education. Certainly, far from being my invention, this artifice is ancient. For several thousands of years the Sufi, Tao and Zen ideas were perpetuated in apprentices’ minds by means of amazing allegories and unanswerable questions. I guess that the Greek sophists, Heraclitus, Socrates and the Talmudists did the same.
 
-(18)  I proposed a third class of strategy: “preparing the surprise”.
+<span id="reference-18">18.</span>  I proposed a third class of strategy: “preparing the surprise”.
 
 ---

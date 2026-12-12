@@ -31,7 +31,7 @@ The freedom of questioning **everything** - other people's reason and yours incl
 
 The difference between a critical and a complacent person is the difference between an open and a closed mind. The open mind is continuously self-correcting and alert to newness. It will keep learning as it meets reality; even starting in error it will probably home in towards valid conclusions. The closed mind is done; can only parrot certainty, censor or destroy.
 
-Those who profess that critical thinking is nothing but inspecting beliefs and arguments to be **correct** - that is, realistic and disciplined [\*], put a yoke on their own neck and then preach freedom. Kierkegaard would say: "Among all of them, *critical thinkers*, is there one who is a critical thinker?"[\*\*]
+Those who profess that critical thinking is nothing but inspecting beliefs and arguments to be **correct** - that is, realistic and disciplined <sup><a href="#reference-star-1">&#42;</a></sup>, put a yoke on their own neck and then preach freedom. Kierkegaard would say: "Among all of them, *critical thinkers*, is there one who is a critical thinker?"<sup><a href="#reference-star-2">&#42;&#42;</a></sup>
 
 The critical mind - with its intuitive movement, its *common sense* judgements and its more orderly ulterior reasoning - tests itself and the world, with no holds barred, open in permanence to revise its and other people's beliefs, perpetually ready to question certainty, anew, from scratch. It does not have its limits set by prescribed, "proper" questions, it rather questions those and invents new questions, untimely ones. The first instinctive move of critical sense is to doubt and resist the steady-state, channelling, obviousness, complacency and sway; it has vocation not to conform, nor be self-satisfied or disciplined. This attitude is priceless provided it doesn't turn into excess and mania.
 
@@ -75,14 +75,14 @@ We have the private mental right to depart from what is; even when the present i
 
 It is at this price of challenging perpetually and undoing the given, the mainstream, that private critical thinking may start something new. You can be disapproving without being right or proving that you are right. This defiance is a reaction of life, of the “me”, not a  good syllogism; it is only when you affirm your critique as true and rational or want to convince other people that you must justify and prove from the beginning.
 
-The live movement of the **critical mind uses two measures** “deux poids, deux mesures” [1], not one: besides testing against reality, standards, definitions and other people’s views, it is also testing things against us: our angle of view, our interests, our taste, our understanding and even the most obscure of our feelings.
+The live movement of the **critical mind uses two measures** “deux poids, deux mesures” <sup><a href="#reference-1">1</a></sup>, not one: besides testing against reality, standards, definitions and other people’s views, it is also testing things against us: our angle of view, our interests, our taste, our understanding and even the most obscure of our feelings.
 
 
                                                                                                                      \*
 
 **Critical spirit is the way life "thinks"**
 
-Something else, liberation, our own point of view, fairness, new truth, life – not just copies of copies - may come from restlessness or discontent, first intuitive or irrational and later, hopefully, thought out and justified among the humans. Creation is undoing, changing, replacing and inventing the not yet existent. It is asking “Why so?” "Why not?" and “Why not otherwise?”  It certainly needs to demolish – mentally - the given and requires *a disorder elbow room* to turn; anarchy at least here in your mind, where your freedom to swing your fist does not meet someone else’s nose [1a]. **Life is not scientifically correct and certainly not politically correct.**
+Something else, liberation, our own point of view, fairness, new truth, life – not just copies of copies - may come from restlessness or discontent, first intuitive or irrational and later, hopefully, thought out and justified among the humans. Creation is undoing, changing, replacing and inventing the not yet existent. It is asking “Why so?” "Why not?" and “Why not otherwise?”  It certainly needs to demolish – mentally - the given and requires *a disorder elbow room* to turn; anarchy at least here in your mind, where your freedom to swing your fist does not meet someone else’s nose <sup><a href="#reference-1a">1a</a></sup>. **Life is not scientifically correct and certainly not politically correct.**
 
 Your critical thinking is – let me repeat - personal, private and unique, with no need of model for a start. It takes place informally, sheltered in your mind, not publicly. It follows your interest and intentions and is grounded by your understanding, the representations in your mind, not someone else’s. Nobody has a right to intrude and to regulate this, your inner garden. It is initially a mixture of feeling, intuition and common (or uncommon) sense thinking. It sketches and follows your reaction, your interest and intentions and is bounded by your understanding, the image in your mind, not someone else’s.
 
@@ -103,13 +103,13 @@ To make this simple, I say that critical thinking is the act of freedom by which
 
 When we cast our criticism among people, we must be coherent, reasonable, moderate and constructive as persistently as we were anarchic inside the crucible of our mind. Often we would wisely chose to express it in veiled irony or question form or even not to express it at all.
 
-To paraphrase the common place of the formerly notorious Dr Johnson, we may follow Fancy for our guide but must take Reason as our companion. [2]
+To paraphrase the common place of the formerly notorious Dr Johnson, we may follow Fancy for our guide but must take Reason as our companion. <sup><a href="#reference-2">2</a></sup>
 
                                                                                                                       \*
 
 **Anathema of the bigot**
 
-A critical temper – which in my mind is the embodiment of the ideal Critical Spirit - questions everything, ceaselessly: to understand, to change, to help or to fight.  It has a habit to test everything from all sides; to judge how things sound after it knocks on them. It soon becomes skilled in doing so. It takes the freedom to see what is inside things, underneath at their root and behind them, "in the sky and below the earth" as Socrates was accused in the Apology [2a]; not to submit instead to dominant testimony and opinion, like mutton. There is nothing wrong in this urge to see things with our own eyes, touch them like Thomas "the Unbeliever", and judge them with our intuition or common sense, as modest and fallible as they may be.
+A critical temper – which in my mind is the embodiment of the ideal Critical Spirit - questions everything, ceaselessly: to understand, to change, to help or to fight.  It has a habit to test everything from all sides; to judge how things sound after it knocks on them. It soon becomes skilled in doing so. It takes the freedom to see what is inside things, underneath at their root and behind them, "in the sky and below the earth" as Socrates was accused in the Apology <sup><a href="#reference-2a">2a</a></sup>; not to submit instead to dominant testimony and opinion, like mutton. There is nothing wrong in this urge to see things with our own eyes, touch them like Thomas "the Unbeliever", and judge them with our intuition or common sense, as modest and fallible as they may be.
 
 The Anglophone bigoted, tried historically and still try today to do away with the critical temper by bad-mouthing it and calling it "critical spirit" from the tip of the lips, as if critical spirit were something evil, inferior, a vice, not something that makes us human and free; what a sad translation of the brilliant French "*esprit critique*"! Without this perverse interpretation of the words in English, often made with a sweaty hand placed on Scripture, I would have simply called my subject "critical spirit" instead of "Critical Thinking". I see critical spirit as the original precursor, true parent and initiator of its recent domesticated offspring and complement, the contemporary "critical thinking" school that appears to be satisfied to merely check validity and argument.
 
@@ -156,11 +156,11 @@ The good judgement itself, the one that should intervene and follow after the an
 
 **Critical thinking may start in uprising but it needs not end in rebellion**
 
-In a justification context, self-examining comes next, to make you master, not slave, of your own critical reaction. Now, to free your deliberation from unaware bias and not to be blinded by passion or wishful thinking, you need to rise above yourself, above your raw critical drive, to understand which is your point of view [3], what moved you to be critical, and if you speak, why you speak and what you want to achieve; otherwise, your criticism is like the buzzing of flies.
+In a justification context, self-examining comes next, to make you master, not slave, of your own critical reaction. Now, to free your deliberation from unaware bias and not to be blinded by passion or wishful thinking, you need to rise above yourself, above your raw critical drive, to understand which is your point of view <sup><a href="#reference-3">3</a></sup>, what moved you to be critical, and if you speak, why you speak and what you want to achieve; otherwise, your criticism is like the buzzing of flies.
 
 Now it is time to accept if on reflection you were mistaken or unfair and if at second thought you are still attached to your criticism, to find other, better arguments. For criticism communicated is also doing things with words, rhetoric.
 
-Now, when you formulate arguments and speak, there is usage and canons to respect [4]. Now you censor yourself as you censor other people. It is insane to practice all we imagine and feel and it is boorish to punish people with our freedom to think and speak; politeness and prudence preserve us from harm!
+Now, when you formulate arguments and speak, there is usage and canons to respect <sup><a href="#reference-4">4</a></sup>. Now you censor yourself as you censor other people. It is insane to practice all we imagine and feel and it is boorish to punish people with our freedom to think and speak; politeness and prudence preserve us from harm!
 
 My view of critical thinking values and includes inevitably, logic and good scientific method, all the good advice of the "critical thinking" books, *but without being reduced to them.* The reasoning is much larger in scope.
 
@@ -181,26 +181,29 @@ Who likes chaos? But we need this dark space of wild freedom in the mind to conc
 Last but not least; critical thinkers must have ideas. Where there is no sign of pregnancy even the midwifery of Socrates will help no birth.
 
 
-                                                                                                                                                          © 2011, 2012, 2014, 2015  Ioan Tenner & Daniel Tenner
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+© 2011, 2012, 2014, 2015  Ioan Tenner & Daniel Tenner
 
-[\*] Take a typical example of how critical thinking is defined in the justification mode:
+---
+
+## References
+
+<span id="reference-star-1">&#42;</span> Take a typical example of how critical thinking is defined in the justification mode:
 "We  understand critical thinking to be purposeful, self-regulatory judgment which results  in interpretation, analysis,  evaluation, and  inference, as  well as the explanation  of   the evidential,  conceptual,  methodological,  criteriological, or contextual considerations upon which that judgment was based."(cf. Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction. The Delphi Report: Research findings and recommendations prepared for the American Philosophical Association. P. Facione, Project Director. ERIC Doc.No. ED315-423, 1990.) It seems to me that beyond the well thought goal to make all critical thinking objective and rational there is a blindness concerning the reality of the critical mind at work and its functions, personal and social; mainly to affirm something different and to change something.
 
-[\*\*] See Lear, Jonathan, A CASE FOR IRONY, Harvard U.P., Cambridge Mass., .., 2011
+<span id="reference-star-2">&#42;&#42;</span> See Lear, Jonathan, A CASE FOR IRONY, Harvard U.P., Cambridge Mass., .., 2011
 
-[1] Deuteronomy. 25:13-14 and Proverbs 20:10
+<span id="reference-1">1.</span> Deuteronomy. 25:13-14 and Proverbs 20:10
 
-[1a] "In June 1919 the Harvard Law Review published an article by legal philosopher Zechariah Chafee, Jr. titled “Freedom of Speech in War Time” and it contained a version of the expression spoken by an anonymous judge [ZCYQ] [ZCHL]: Each side takes the position of the man who was arrested for swinging his arms and hitting another in the nose, and asked the judge if he did not have a right to swing his arms in a free country. “Your right to swing your arms ends just where the other man’s nose begins.” ( [ZCYQ] 2006, The Yale Book of Quotations by Fred R. Shapiro, Section Zechariah Chafee, Jr., Page 141, Yale University Press, New Haven. (Verified on paper) [ZCHL] 1919 June, Harvard Law Review, Freedom of Speech in War Time by Zechariah Chafee, Jr., Start Page 932, Quote Page 957, Harvard Law Review Association, Cambridge, Massachusetts. (Google Books full view))" All this quote cf. and quoted with thanks from Quote Investigator
+<span id="reference-1a">1a.</span> "In June 1919 the Harvard Law Review published an article by legal philosopher Zechariah Chafee, Jr. titled “Freedom of Speech in War Time” and it contained a version of the expression spoken by an anonymous judge [ZCYQ] [ZCHL]: Each side takes the position of the man who was arrested for swinging his arms and hitting another in the nose, and asked the judge if he did not have a right to swing his arms in a free country. “Your right to swing your arms ends just where the other man’s nose begins.” ( [ZCYQ] 2006, The Yale Book of Quotations by Fred R. Shapiro, Section Zechariah Chafee, Jr., Page 141, Yale University Press, New Haven. (Verified on paper) [ZCHL] 1919 June, Harvard Law Review, Freedom of Speech in War Time by Zechariah Chafee, Jr., Start Page 932, Quote Page 957, Harvard Law Review Association, Cambridge, Massachusetts. (Google Books full view))" All this quote cf. and quoted with thanks from Quote Investigator
 http://quoteinvestigator.com/2011/10/15/liberty-fist-nose/
 where you can read the whole history of the expression
 
-[2] The original was “We may take Fancy for a companion, but must follow Reason as our guide.” —DR. SAMUEL JOHNSON, letter to James Boswell in: Boswell James, The life of Samuel Johnson..., vol. 1, Carter, Hendee and Co, Boston, 1832
+<span id="reference-2">2.</span> The original was “We may take Fancy for a companion, but must follow Reason as our guide.” —DR. SAMUEL JOHNSON, letter to James Boswell in: Boswell James, The life of Samuel Johnson..., vol. 1, Carter, Hendee and Co, Boston, 1832
 
-[2a] "There is a certain Socrates, a wise man, a ponderer over the things in the air and one who has investigated the things beneath the earth and who makes the weaker argument the stronger." The Apology, In PLATO - EUTHYPHRO APOLOGY CRITO PHAEDO PHAEDRUS, Loeb Classical Library, Tr. H.N. Fowler, Harward U.P., Cambridge..,London, 2005, p.73
+<span id="reference-2a">2a.</span> "There is a certain Socrates, a wise man, a ponderer over the things in the air and one who has investigated the things beneath the earth and who makes the weaker argument the stronger." The Apology, In PLATO - EUTHYPHRO APOLOGY CRITO PHAEDO PHAEDRUS, Loeb Classical Library, Tr. H.N. Fowler, Harward U.P., Cambridge..,London, 2005, p.73
 
-[3] Gert J. J. Biesta and Geert Jan J.M. Stams, Critical Thinking and the Question of Critique..., Studies in Philosophy and Education 20: 57–74, 2001, Kluwer Academic Publishers
+<span id="reference-3">3.</span> Gert J. J. Biesta and Geert Jan J.M. Stams, Critical Thinking and the Question of Critique..., Studies in Philosophy and Education 20: 57–74, 2001, Kluwer Academic Publishers
 
-[4] McInerny, D. Q., Being Logical. A Guide to Good Thinking, Random House, New York, 2004
+<span id="reference-4">4.</span> McInerny, D. Q., Being Logical. A Guide to Good Thinking, Random House, New York, 2004
 
 ---

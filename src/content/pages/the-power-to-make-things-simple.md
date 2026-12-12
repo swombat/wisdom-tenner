@@ -29,9 +29,9 @@ Before making things simple for other people, the intricate must become limpid *
 One’s deeper understanding forms subtle intellectual shapes and layers of words and representation. Yet, all this subtlety must remain your own concern; when you go out to do things among people better be as obvious as daylight. This shedding of light is a competence which requires particular understanding and know-how.
 
 
-**You** *make* **things simple when you bring people to understand them\*.**
+**You** *make* **things simple when you bring people to understand them<sup><a href="#reference-star-1">&#42;</a></sup>.**
 
-**For you, for me, to understand means to place something in accord with** *our* **reality as** *we* **live it; with the effect that it may become part of it, of our common sense reference and the "metaphors we live by". Understanding brings things within our minds’ direct reach, compatible and articulated with our existing representations and *ways*, so that the words become ours as we become** **qualified****to use them\*\*.**
+**For you, for me, to understand means to place something in accord with** *our* **reality as** *we* **live it; with the effect that it may become part of it, of our common sense reference and the "metaphors we live by". Understanding brings things within our minds’ direct reach, compatible and articulated with our existing representations and *ways*, so that the words become ours as we become** **qualified****to use them<sup><a href="#reference-star-2">&#42;&#42;</a></sup>.**
 
 Nobody else can understand on your behalf or hand understanding over to you. Other people can explain *to* you but not understand *for* you. You are the only one who can grasp and figure, for yourself. You understand that which resounds in insights and metaphors familiar to your mind and in words, commonsense to you, which you are at ease to use. You understand when you exclaim: "Aha! I see! "; "So this is what it is!" "This is what it means for me", "This is how it works!".
 
@@ -57,7 +57,7 @@ In exchange of clarity and simpler choices that make them feel secure, people de
 
 *We trust instinctively those who make us understand*. We seek those who reduce our doubts as we trust those who made us believe. We follow those who show ends of tunnels and light in the dark. We entrust the clarifying minds to think for us and to define *what things are*, to explain *how they are and what they mean*, how the world is, *what choices we have* and *thus, what we should do*.
 
-The subject *understood,*grows into the unquestioned fabric of our personal common sense view of the world. Inevitably, we trust our own understanding. That is the ultimate "fast" reference\*\*\*, the basic beliefs we rely on, without re-verifying, in our daily life and in critical situations.
+The subject *understood,*grows into the unquestioned fabric of our personal common sense view of the world. Inevitably, we trust our own understanding. That is the ultimate "fast" reference<sup><a href="#reference-star-3">&#42;&#42;&#42;</a></sup>, the basic beliefs we rely on, without re-verifying, in our daily life and in critical situations.
 ​
 
 **There is no stronger persuasion than causing people to understand**:
@@ -98,15 +98,15 @@ If you want to use the power to make things simple, discern how different it is 
 
 **Making things simple is a translator’s work**. It consists in devising occasions of understanding for other people. For this, you lift ideas, references, explanations, narratives, things... from one frame and fit them into another frame - that of the people you want to inform, move and help; their frame. (Imagine this word, "frame" like an actual frame of a painting; you need to fix and delimit the picture in a local frame, meaningful and receivable to your target public).
 
-While rendering in a new frame, you translate and interpret from one language to another, from literary into vernacular, from one point of view (or even world-view)  to another, one context, frame of reference and set of references, level of abstraction and occasion to another, from one image to another, one paradigm to another, from one culture to another, from one understanding and sensibility to another, and sometimes even *from one truth to another*. *Deeper*, *your work is to discern and use the "meme"\*\*\*\* the idea or structure of meaning viable to spread into other minds*; once understood, you become able to formulate it in many languages and various levels of complication or simplicity.
+While rendering in a new frame, you translate and interpret from one language to another, from literary into vernacular, from one point of view (or even world-view)  to another, one context, frame of reference and set of references, level of abstraction and occasion to another, from one image to another, one paradigm to another, from one culture to another, from one understanding and sensibility to another, and sometimes even *from one truth to another*. *Deeper*, *your work is to discern and use the "meme"<sup><a href="#reference-star-4">&#42;&#42;&#42;&#42;</a></sup> the idea or structure of meaning viable to spread into other minds*; once understood, you become able to formulate it in many languages and various levels of complication or simplicity.
 
-That which you understood, you convey avoiding the too many of words - following the old precept of Occam's Razor\*\*\*\*\* - the law of succinctness. This law of parsimony advises to chose the interpretation with fewer components, to use the minimal number of assumptions necessary, **but in no way less than the explanations necessary to represent truly.**
+That which you understood, you convey avoiding the too many of words - following the old precept of Occam's Razor<sup><a href="#reference-star-5">&#42;&#42;&#42;&#42;&#42;</a></sup> - the law of succinctness. This law of parsimony advises to chose the interpretation with fewer components, to use the minimal number of assumptions necessary, **but in no way less than the explanations necessary to represent truly.**
 
 As for any form of translation, you must master the two languages, and be aware of what you do; imagine someone who only knows the language from which he wants to translate, not the target language; or imagine a book translated by someone who does not understand it; imagine a book *simplified in translation* – that is the difference between making things understandable and vulgarising them for people considered too silly to comprehend. *Traduttore traditore*.
 
 To make things simple, you do not scorn your public, on the contrary, you respect people, you have empathy and patience; it does not help to shout louder from your ivory tower to those people you do not know or understand or care for. They hear very well, maybe better than you; it's just that you do not make sense to their local world.
 
-Those who give signs - irritated, superior, knowing and impatient - that they cannot stand ignorance and incompetence – the very reason why people need things to be re-presented to them, the reason they need your help – cannot be advisors and teachers; or they will be poor ones. [1]
+Those who give signs - irritated, superior, knowing and impatient - that they cannot stand ignorance and incompetence – the very reason why people need things to be re-presented to them, the reason they need your help – cannot be advisors and teachers; or they will be poor ones. <sup><a href="#reference-1">1</a></sup>
 
                                                                                                                       \*
 
@@ -162,7 +162,7 @@ To use the power, do not confuse simplicity with precision either. In fact, prec
 
 **A strange sort of truth is that which is not understood.** Could it be deliberate obfuscation?
 
-For living people, truth requires some familiar shape. “*Precision is not truth*” as Matisse the great painter wrote so resoundingly [2]. Art – that *lie created to tell the truth* [3] – has the power of making people understand, make theirs that which counts, instead of *snowing* people with details. Quality simplification needs not be precise but must be – let me repeat – honest and intelligent; you explain loyally what you understood, not what you didn't. It must also be inspired; making things understandable is talent, an art, not science.
+For living people, truth requires some familiar shape. “*Precision is not truth*” as Matisse the great painter wrote so resoundingly <sup><a href="#reference-2">2</a></sup>. Art – that *lie created to tell the truth* <sup><a href="#reference-3">3</a></sup> – has the power of making people understand, make theirs that which counts, instead of *snowing* people with details. Quality simplification needs not be precise but must be – let me repeat – honest and intelligent; you explain loyally what you understood, not what you didn't. It must also be inspired; making things understandable is talent, an art, not science.
 
 I hope I repeated this sufficiently to make my point: to make complex reality simple you do not measure it better, count it better, analyse it better or describe it more strictly; what you do is to interpret it from a human angle, *with us as a measure of all things*, to create a familiar representation that will organize it with intuitive meaning, formulate it in household terms, from the person’s point of view at the centre.
 
@@ -178,8 +178,8 @@ Observe that **you do not make things simple in general**, but for specific pers
 
 For this reason, you do not start a good explanation *from* a distant subject to describe it *to* the people down here; you start from the people present (from where they are now), you take them with you and explore with them the subject up there: and you do it in their own words and examples.
 
-                                                        *"Words do not make a man understand;*
-*You must get the man to understand them." [3a]*
+> *"Words do not make a man understand;*  
+> *You must get the man to understand them." <sup><a href="#reference-3a">3a</a></sup>*
 
 This is the secret formula from the grimoire of masterful teaching.
 
@@ -189,13 +189,13 @@ Making things simple follows a mastery curve; from innocent superficiality to wi
 
 First you know so little that things look simple to you. Ignorance sees things simple grasping only what meets the eye. This is false simplicity.
 
-As you learn, things become extremely complicated and your mind is falling to the cult of precision and completeness; to explain, you must tell everything. *The map grows as large as the territory* [4]. Erudition discovers and knows successively the bitter-sweet despair of never-ending complication. Now, simplicity is impossible.
+As you learn, things become extremely complicated and your mind is falling to the cult of precision and completeness; to explain, you must tell everything. *The map grows as large as the territory* <sup><a href="#reference-4">4</a></sup>. Erudition discovers and knows successively the bitter-sweet despair of never-ending complication. Now, simplicity is impossible.
 
 Finally, there is this sudden moment of bliss when "Aha!" everything falls in place and things are simple again but in a new way. Now you see form and order, coherence in complication, symmetry in chaos. You see the few things that count. You may even glimpse from where things come and where they go. Understanding crystallizes the essential, in a clear form and in your own words, coming naturally; now you got the power. You are ready for making things simple.
 
-This new gift emerges after you forgot everything you learned “in school”, as Einstein wrote [5].
+This new gift emerges after you forgot everything you learned “in school”, as Einstein wrote <sup><a href="#reference-5">5</a></sup>.
 
-By then, you replaced remembering with understanding. Instead of sleeping in you, your knowledge became you. Now you find Boileau, the poet, to be right: *"Ce que l'on conçoit bien s'énonce clairement / Et les mots pour le dire arrivent aisément."*[5a]
+By then, you replaced remembering with understanding. Instead of sleeping in you, your knowledge became you. Now you find Boileau, the poet, to be right: *"Ce que l'on conçoit bien s'énonce clairement / Et les mots pour le dire arrivent aisément."*<sup><a href="#reference-5a">5a</a></sup>
 
                                                                                                                     \*
 
@@ -209,7 +209,7 @@ You made things simple indeed when you helped people see them, feel them, repres
 
                                                                                                                         \*
 
-As I used to explain many years ago [1], to experts needing to become consultants, this is the advisor’s haiku of making things simple:
+As I used to explain many years ago <sup><a href="#reference-1">1</a></sup>, to experts needing to become consultants, this is the advisor’s haiku of making things simple:
 
 “*A good specialist can explain with precision.
 He can explain things as complicated as they exactly are.
@@ -223,7 +223,7 @@ My father, a university professor in “electronics and automation,” used to s
 
                                                                                                                          \*
 
-**To make things simple you find, or, if needed, you invent with fantasy**, landmarks, shoulders of giants, fulcrums for the lever of comprehension [6] on which our mind leans to move its world.
+**To make things simple you find, or, if needed, you invent with fantasy**, landmarks, shoulders of giants, fulcrums for the lever of comprehension <sup><a href="#reference-6">6</a></sup> on which our mind leans to move its world.
 
 You scaffold and organise. You build steps and ladders. When you want to make things simple in deliberation among many choices, you do present the variety, with pros and cons, but you do propose one or two relevant directions, judiciously, for the decider to choose responsibly; and you advise one if you bear to take risk.
 
@@ -290,45 +290,45 @@ Always end with the first next step to do.
                                                                                                                            \*
 
 
-While you do all these laborious things, relax with a pinch of humor, do not forget the bold poetry of Saint Ephrem the Syrian : *"Because it does things easily, simplicity resembles God who easily creates everything."*[7]
+While you do all these laborious things, relax with a pinch of humor, do not forget the bold poetry of Saint Ephrem the Syrian : *"Because it does things easily, simplicity resembles God who easily creates everything."*<sup><a href="#reference-7">7</a></sup>
 
 
-                                                                                                            © 2011, 2012, 2015  Ioan Tenner & Daniel Tenner
+© 2011, 2012, 2015  Ioan Tenner & Daniel Tenner
 
-\_\_\_\_\_\_
+---
 
-Notes and references:
+## References
 
-\* There is no such thing as "making things simple i*n general*", or "objectively. Simplicity is in the living person's mind, relative to a person's existing or to a group's shared knowledge; *perceived and**felt*, not formally analysed. "Simple" means that it makes good common sense *here* and *now*, for *these* people, in *this* context, with this purpose. [Simplicity is by our personal measure](/blog/man-is-the-measure-of-all-things/).  Universal simplicity is a machine-dream. (It is true though that proper knowledge also includes becoming acquainted with the "thing", as it is, represented in its context of origin and measure).
+<span id="reference-star-1">&#42;</span> There is no such thing as "making things simple i*n general*", or "objectively. Simplicity is in the living person's mind, relative to a person's existing or to a group's shared knowledge; *perceived and**felt*, not formally analysed. "Simple" means that it makes good common sense *here* and *now*, for *these* people, in *this* context, with this purpose. [Simplicity is by our personal measure](/blog/man-is-the-measure-of-all-things/).  Universal simplicity is a machine-dream. (It is true though that proper knowledge also includes becoming acquainted with the "thing", as it is, represented in its context of origin and measure).
 
-\*\* Ludwig Wittgenstein, Tractatus Logico-Philosophicus(1922) : "4.021 A proposition is a picture of reality: for if I understand a proposition, I know the situation that it represents...."
+<span id="reference-star-2">&#42;&#42;</span> Ludwig Wittgenstein, Tractatus Logico-Philosophicus(1922) : "4.021 A proposition is a picture of reality: for if I understand a proposition, I know the situation that it represents...."
 
-\*\*\* John Kekes, A New Defence of Common Sense, American Philosophical Quarterly, Vol. 16, No. 2 (Apr., 1979), pp. 115-122
+<span id="reference-star-3">&#42;&#42;&#42;</span> John Kekes, A New Defence of Common Sense, American Philosophical Quarterly, Vol. 16, No. 2 (Apr., 1979), pp. 115-122
 
-\*\*\*\*See for example Chesterman, Andrew, Memes of translation : the spread of ideas in translation theory, John Benjamins Publishing Co., Amsterdam.., 1997 , the original idea coming as it is widely known from Richard Dawkins' "Selfish Gene" (1976)
+<span id="reference-star-4">&#42;&#42;&#42;&#42;</span> See for example Chesterman, Andrew, Memes of translation : the spread of ideas in translation theory, John Benjamins Publishing Co., Amsterdam.., 1997 , the original idea coming as it is widely known from Richard Dawkins' "Selfish Gene" (1976)
 
-\*\*\*\*\* Spade, Paul Vincent, The Cambridge Companion to Ockham, Cambridge U.P., Cambridge, 2006
+<span id="reference-star-5">&#42;&#42;&#42;&#42;&#42;</span> Spade, Paul Vincent, The Cambridge Companion to Ockham, Cambridge U.P., Cambridge, 2006
 
-[1] ”Persons allergic to incompetence cannot be consultants.” In: Tenner I., [The Consulting Difference](http://www.scribd.com/doc/202141884/The-Consulting-Difference-C-Ioan-Tenner-1988-98), Digital Equipment Europe, Geneva, 1986
+<span id="reference-1">1.</span> ”Persons allergic to incompetence cannot be consultants.” In: Tenner I., [The Consulting Difference](http://www.scribd.com/doc/202141884/The-Consulting-Difference-C-Ioan-Tenner-1988-98), Digital Equipment Europe, Geneva, 1986
 
-[2] Precision is not truth. Henri E. B. Matisse, 1947 "L'exactitude n'est pas la vérité" "Exactitude is not truth" essay in which he wrote: "...to sum up observations that I have been making for many years on the characteristics of a drawing, characteristics that do  not depend on the exact copying of natural forms, or on the patient assembling of exact details, but on the profound feeling of the artist before the objects which he has chosen, on which his attention is focused, and the spirit of which he has penetrated..." "... Thus there is an inherent truth which must be disengaged from the outward appearance of the object to be represented. this is the only truth that matters." From an essay written in May 1947 in the catalogue of an exhibition of Matisse's drawings in Liège cf Henri Matisse, Retrospective Exhibition of Paintings, Drawings and Sculpture Organized in Collaboration with he Artist, Philadelphia Museum of Art exhibition catalogue 3 April-9 May 1948, pp 33-34
+<span id="reference-2">2.</span> Precision is not truth. Henri E. B. Matisse, 1947 "L'exactitude n'est pas la vérité" "Exactitude is not truth" essay in which he wrote: "...to sum up observations that I have been making for many years on the characteristics of a drawing, characteristics that do  not depend on the exact copying of natural forms, or on the patient assembling of exact details, but on the profound feeling of the artist before the objects which he has chosen, on which his attention is focused, and the spirit of which he has penetrated..." "... Thus there is an inherent truth which must be disengaged from the outward appearance of the object to be represented. this is the only truth that matters." From an essay written in May 1947 in the catalogue of an exhibition of Matisse's drawings in Liège cf Henri Matisse, Retrospective Exhibition of Paintings, Drawings and Sculpture Organized in Collaboration with he Artist, Philadelphia Museum of Art exhibition catalogue 3 April-9 May 1948, pp 33-34
 Cf Chipp HB, Seltz PH, Theories of modern art, Univ of California Press, Berkeley…, 1968 p. 138
 
-[3] Pablo Picasso: “Art is lies that tell the truth.” "Nous savons tous que l'art n'est pas la vérité. L’art est un mensonge qui nous fait comprendre la vérité, du moins la vérité qu’il nous est donne de pouvoir comprendre.. » From an interview by Marius de Zayas, "Picasso speaks", The Arts(New York), vol. iii no 5, may 1923. p. 315-326 tr. into French by D. Collins in: Bernadac M-L, Michael A., éd. PICASSO, Propos sur l’art, Gallimard, Paris, 1998, p.17
+<span id="reference-3">3.</span> Pablo Picasso: “Art is lies that tell the truth.” "Nous savons tous que l'art n'est pas la vérité. L’art est un mensonge qui nous fait comprendre la vérité, du moins la vérité qu’il nous est donne de pouvoir comprendre.. » From an interview by Marius de Zayas, "Picasso speaks", The Arts(New York), vol. iii no 5, may 1923. p. 315-326 tr. into French by D. Collins in: Bernadac M-L, Michael A., éd. PICASSO, Propos sur l’art, Gallimard, Paris, 1998, p.17
 
-*[3a] Zenrinkushu, in Blyth R.,H., HAIKU Vol. 1, Eastern Culture, Hokuseido, Tokyo, 1981, p. 24*
+<span id="reference-3a">3a.</span> *Zenrinkushu, in Blyth R.,H., HAIKU Vol. 1, Eastern Culture, Hokuseido, Tokyo, 1981, p. 24*
 
-[4] Borges: “. . . In that Empire, the Art of Cartography attained such Perfection that the map of a single Province occupied the entirety of a City, and the map of the Empire, the entirety of a Province. In time, those Unconscionable Maps no longer satisfied, and the Cartographers Guilds struck a Map of the Empire whose size was that of the Empire, and which coincided point for point with it. The following Generations, who were not so fond of the Study of Cartography as their Forebears had been, saw that that vast Map was Useless, and not without some Pitilessness was it, that they delivered it up to the Inclemencies of Sun and Winters. In the Deserts of the West, still today, there are Tattered Ruins of that Map, inhabited by Animals and Beggars; in all the Land there is no other Relic of the Disciplines of Geography.” On Exactitude in Science, Suarez Miranda,Viajes de varones prudentes, Libro IV,Cap. XLV, Lerida, 1658, From Jorge Luis Borges, Collected Fictions, Translated by Andrew Hurley Copyright Penguin, 1999.
+<span id="reference-4">4.</span> Borges: “. . . In that Empire, the Art of Cartography attained such Perfection that the map of a single Province occupied the entirety of a City, and the map of the Empire, the entirety of a Province. In time, those Unconscionable Maps no longer satisfied, and the Cartographers Guilds struck a Map of the Empire whose size was that of the Empire, and which coincided point for point with it. The following Generations, who were not so fond of the Study of Cartography as their Forebears had been, saw that that vast Map was Useless, and not without some Pitilessness was it, that they delivered it up to the Inclemencies of Sun and Winters. In the Deserts of the West, still today, there are Tattered Ruins of that Map, inhabited by Animals and Beggars; in all the Land there is no other Relic of the Disciplines of Geography.” On Exactitude in Science, Suarez Miranda,Viajes de varones prudentes, Libro IV,Cap. XLV, Lerida, 1658, From Jorge Luis Borges, Collected Fictions, Translated by Andrew Hurley Copyright Penguin, 1999.
 
-[5] Albert Einstein: "Education is that which remains, if one has forgotten everything he learned in school." Albert Einstein, Out of my later years. [Essays], PHILOSOPHICAL LIBRARY, NEW YORK 1950 p 36
+<span id="reference-5">5.</span> Albert Einstein: "Education is that which remains, if one has forgotten everything he learned in school." Albert Einstein, Out of my later years. [Essays], PHILOSOPHICAL LIBRARY, NEW YORK 1950 p 36
 
-[5a] Nicolas Boileau-Despréaux De L'Art poétique (1674) Canto I, l. 153. :
+<span id="reference-5a">5a.</span> Nicolas Boileau-Despréaux De L'Art poétique (1674) Canto I, l. 153. :
 "Whatever is well conceived is clearly said,
 And the words to say it flow with ease."
 
-[6] Archimedes; “Give me but one firm spot on which to stand, and I will move the earth.” The Oxford Dictionary of Quotations, Second Edition, Oxford University Press, London, 1953, p. 14.
+<span id="reference-6">6.</span> Archimedes; “Give me but one firm spot on which to stand, and I will move the earth.” The Oxford Dictionary of Quotations, Second Edition, Oxford University Press, London, 1953, p. 14.
 
-[7]  cf Kees den Biesen, Simple and Bold - Ephrem's Art of Symbolic Thought, Gorgias Press, New Jersey, 2006
+<span id="reference-7">7.</span>  cf Kees den Biesen, Simple and Bold - Ephrem's Art of Symbolic Thought, Gorgias Press, New Jersey, 2006
 
 ---
 

@@ -21,7 +21,7 @@ The cause is that the subjects I want to think out with my own head are controve
 Words are not impersonal, nor innocent, not obvious, nor resolved. Names are big axes to grind, weapons forged for the battlefield of free thought and speech.
 
 
-Late in my season of harvest, I am bored to trot nicely behind a flock and bend my mind to fit it to the words given as if their forms were the eternal Ideas of Plato [1]; I want to put in writing what I conceive in my mind - impressions and representations wealthier than words, ideas that flow occasionally differing from current notions - even when my stream could stray in error. “Speak what I feel, not what I ought to say" [2]
+Late in my season of harvest, I am bored to trot nicely behind a flock and bend my mind to fit it to the words given as if their forms were the eternal Ideas of Plato <sup><a href="#reference-1">1</a></sup>; I want to put in writing what I conceive in my mind - impressions and representations wealthier than words, ideas that flow occasionally differing from current notions - even when my stream could stray in error. “Speak what I feel, not what I ought to say" <sup><a href="#reference-2">2</a></sup>
 
                                                                                                                                 \*
 
@@ -32,13 +32,13 @@ The sages understood, perhaps before the legend of Babel was put in writing, tha
 “*Zilu said, ‘The ruler of Wei has been waiting for you, in order with you to administer the government. What will you consider the first thing to be done?’
 The Master replied, ‘What is necessary is to rectify names.’
 ‘So, indeed!’ said Zilu ‘You are wide of the mark! Why must there be such rectification?’
-The Master said, ‘How uncultivated are you, You!  A superior man, in regard to what he does not know, shows a cautious reserve. If names be not correct, language is not in accordance with the truth of things. If language be not in accordance with the truth of things, affairs cannot be carried on to success. When affairs cannot be carried on to success, proprieties and music will not flourish. When proprieties and music do not flourish, punishments will not be properly awarded. When punishments are not properly awarded, the people do not know now to move hand or foot. Therefore a superior man considers it necessary that the names he uses may be spoken appropriately, and also that what he speaks may be carried out appropriately. What the superior man requires, is just that in his words there may be nothing incorrect.’* ”[3]
+The Master said, ‘How uncultivated are you, You!  A superior man, in regard to what he does not know, shows a cautious reserve. If names be not correct, language is not in accordance with the truth of things. If language be not in accordance with the truth of things, affairs cannot be carried on to success. When affairs cannot be carried on to success, proprieties and music will not flourish. When proprieties and music do not flourish, punishments will not be properly awarded. When punishments are not properly awarded, the people do not know now to move hand or foot. Therefore a superior man considers it necessary that the names he uses may be spoken appropriately, and also that what he speaks may be carried out appropriately. What the superior man requires, is just that in his words there may be nothing incorrect.’* ”<sup><a href="#reference-3">3</a></sup>
 
 The Confucian Zhengming - Rectification of Names - proposed that office-holders were either to be called their correct names (that is, the name corresponding to real behaviour), or they were to live up to the ideal name of their role. Either the people go about calling that government official a thief – or he behaves like a government official should! Philosophers soon extended this good idea to the meaning of words.
 
 Unfortunately, the tyrants of this world did and do understand the rectification of names their way and turn it upside-down, eager to alter, decree and censor words in order to cage minds and thus change the world to their fancy. In History, [word-police is one of the signs of the Beast.](/blog.html) This is what Inquisition did and all oppressive holders of exclusive ideas will do to control “dangerous” thoughts. This is what German or Stalinist fascism did, what the "cultural revolution" proceeded to do in China.
 
-Totalitarians of the world unite instinctively to create their Newspeak of New Man [4]: simplified, few rigid words, shallow, hypocrite meaning, censored speech, to occupy the verbal space which cements society and to prevent critical thinking at its root by numbing the minds.
+Totalitarians of the world unite instinctively to create their Newspeak of New Man <sup><a href="#reference-4">4</a></sup>: simplified, few rigid words, shallow, hypocrite meaning, censored speech, to occupy the verbal space which cements society and to prevent critical thinking at its root by numbing the minds.
 
 Other more honoured authorities of Doctrine and Method need to control words as well, to defend the status-quo. Disorder and uncontrolled evolution of meaning could spark paradoxes and re-define truth, endangering the well-being of current theories; to avert such danger, I am sad to say that the educational systems have a vocation to choke any indiscipline of words and to reduce vocabularies under the pretext of simplifying them in order to be equally understandable for everybody.
 
@@ -76,11 +76,11 @@ To use words instead of being their toy I needed to take a distance from them.
 
 One way I found to make my words my own was - and still is - to meet their parents; to find from where these words come and how they came to mean what they mean today. I discovered thus amazing roots and branches, some of them very clear in meaning; veils of dust and euphemistic taming are blown away and light shines when you see the naked root of words. **Etymology emancipates**.
 
-I became an occasional scholar. Books, even big dictionaries, do not bite. I soon discovered that cheap dictionaries are cheap; in English, you have an interest to look into that "King James" Version of dictionaries, the Oxford English Dictionary (OED) [5], not to be confused with the many shortened dictionaries with similar sounding marketing names, made simple for us simple people by authors who know better what we need to know. Many Etymological dictionaries, free at [Internet Archive](http://archive.org/details/texts), will serve one as well. I found out how many amazing meanings and nuances there are for one word, how usage changed with times and interests, some lost and some new.
+I became an occasional scholar. Books, even big dictionaries, do not bite. I soon discovered that cheap dictionaries are cheap; in English, you have an interest to look into that "King James" Version of dictionaries, the Oxford English Dictionary (OED) <sup><a href="#reference-5">5</a></sup>, not to be confused with the many shortened dictionaries with similar sounding marketing names, made simple for us simple people by authors who know better what we need to know. Many Etymological dictionaries, free at [Internet Archive](http://archive.org/details/texts), will serve one as well. I found out how many amazing meanings and nuances there are for one word, how usage changed with times and interests, some lost and some new.
 
 As I read the successive transformations of words, it dawned on me that I too can improve the meaning; there is nothing sacred in it. You have a right to learn but also to think and adapt.
 
-I learned that each word comes from some simple old root in some old exotic language, adapted from something else for some newer purpose. It had some blunt, telling, primary meaning, sometimes closer to flat reality than today, a first-hand label. At times I felt dissatisfied with the way some old word was impoverished or crippled or misunderstood, even falsified. Often, some important reality or thought or metaphor was lost in translation. On my way I also found occasionally other, sharper, related words that express better what I mean\*.
+I learned that each word comes from some simple old root in some old exotic language, adapted from something else for some newer purpose. It had some blunt, telling, primary meaning, sometimes closer to flat reality than today, a first-hand label. At times I felt dissatisfied with the way some old word was impoverished or crippled or misunderstood, even falsified. Often, some important reality or thought or metaphor was lost in translation. On my way I also found occasionally other, sharper, related words that express better what I mean<sup><a href="#reference-star-1">&#42;</a></sup>.
 
                                                                                                                             \*
 
@@ -98,9 +98,9 @@ The same word changes meaning quite dramatically with context, timing, the one w
 
 Understanding that the same word may express different things and that many meanings can be conveyed by the same word freed me to see words as tools, changeable means, not unmoving ends;
 
-*“The fish trap exists because of the fish; once you’ve gotten the fish, you can forget the trap. The rabbit snare exists because of the rabbit; once you’ve gotten the rabbit, you can forget the snare. Words exist because of meaning; once you’ve gotten the meaning, you can forget the words. Where can I find a man who has forgotten words to have a word with him?"* [6]
+*“The fish trap exists because of the fish; once you’ve gotten the fish, you can forget the trap. The rabbit snare exists because of the rabbit; once you’ve gotten the rabbit, you can forget the snare. Words exist because of meaning; once you’ve gotten the meaning, you can forget the words. Where can I find a man who has forgotten words to have a word with him?"* <sup><a href="#reference-6">6</a></sup>
 
-Moreover, we learn from the study of languages that different cultures think somewhat differently, with their specific notions. Each tongue shapes its own riverbed of thinking as explained by the Saphir - Whorf hypothesis [7]. Many disagreements could be treated better by accepting to imagine ourselves in the other culture’s place.
+Moreover, we learn from the study of languages that different cultures think somewhat differently, with their specific notions. Each tongue shapes its own riverbed of thinking as explained by the Saphir - Whorf hypothesis <sup><a href="#reference-7">7</a></sup>. Many disagreements could be treated better by accepting to imagine ourselves in the other culture’s place.
 
 Beware then the patriots who shun people speaking foreign languages!
 
@@ -174,24 +174,25 @@ You ou will simply be educated and trained back into normality. If you insist, y
 
 ​**There may be need for democratic laws of plurality to grant the individual freedom to challenge what words mean.** With reasonable limitations to protect diversity but tradition too. We should establish by what consensual transparent rules the ordinary citizen would rectify and propose meaning in the Twenty First Century.
 
+---
 
--------------------
+## References
 
-[1] The eternal Forms and Ideas of Plato :  Meno 71–81, 85–86,  Cratylus
+<span id="reference-1">1.</span> The eternal Forms and Ideas of Plato :  Meno 71–81, 85–86,  Cratylus
 389–390, 439–440, Symposium 210–211 and other Dialogues
 
-[2] ["Speak what we feel, not what we ought to say" Shakespeare, King Lear
+<span id="reference-2">2.</span> ["Speak what we feel, not what we ought to say" Shakespeare, King Lear
 
-[3] Confucius, Analects, Book XIII, Chapter 3, verses 4-7, translated by James Legge
+<span id="reference-3">3.</span> Confucius, Analects, Book XIII, Chapter 3, verses 4-7, translated by James Legge
 
-[4] George Orwell, 1984 explains Newspeak with such genius that I can only point respectfully to his “Principles of Newspeak” . Whoever wants to recognize the beast from the first glance must study that book: crimethink, prolefeed, goodthink, minitrue thinkpol, doublethink, show fully that new words can be invented to describe unheard-of ignominy.
+<span id="reference-4">4.</span> George Orwell, 1984 explains Newspeak with such genius that I can only point respectfully to his “Principles of Newspeak” . Whoever wants to recognize the beast from the first glance must study that book: crimethink, prolefeed, goodthink, minitrue thinkpol, doublethink, show fully that new words can be invented to describe unheard-of ignominy.
 
-[5], The Oxford English Dictionary (OED) Second Edition, Edited by John Simpson and Edmund Weiner, Clarendon Press, 1989. As it costs a small fortune you better seek the electronic and online versions.
+<span id="reference-5">5.</span>, The Oxford English Dictionary (OED) Second Edition, Edited by John Simpson and Edmund Weiner, Clarendon Press, 1989. As it costs a small fortune you better seek the electronic and online versions.
 
-\*  If patience and interest brought you so far in a similar quest, maybe you already use words much better than I and more confidently, to explain what you mean.
+<span id="reference-star-1">&#42;</span>  If patience and interest brought you so far in a similar quest, maybe you already use words much better than I and more confidently, to explain what you mean.
 
-[6]  The Complete Works of Kuang-Tzu, Tr. Burton Watson, Chapter 26,  External Things, Columbia Univ. Press, New York, 1968, p. 302
+<span id="reference-6">6.</span>  The Complete Works of Kuang-Tzu, Tr. Burton Watson, Chapter 26,  External Things, Columbia Univ. Press, New York, 1968, p. 302
 
- [7] Linguistic relativity and the Sapir-Whorf  Hypothesis develop Einstein’s idea of General Relativity in this debatable but, it seems to me, very useful way. See for example, Leavitt, John, Linguistic Relativities: Language Diversity and Modern Thought, Cambridge, Cambridge University Press, 2011
+<span id="reference-7">7.</span> Linguistic relativity and the Sapir-Whorf  Hypothesis develop Einstein’s idea of General Relativity in this debatable but, it seems to me, very useful way. See for example, Leavitt, John, Linguistic Relativities: Language Diversity and Modern Thought, Cambridge, Cambridge University Press, 2011
 
 ---

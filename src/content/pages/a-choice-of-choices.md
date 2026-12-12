@@ -21,13 +21,13 @@ order: 0
 
 *"There are at least two kinds of games. One could be                                                          called finite; the other infinite. A finite game is played for                                               the purpose of winning, an infinite game for the purpose                                                 of continuing the play...
                                  Finite players play within boundaries; infinite players
-                                 play with boundaries." (James Carse [1])*
+                                 play with boundaries." (James Carse<sup><a href="#reference-1">1</a></sup>)*
 
 
 There is no absolute freedom, except in dreams and in Utopia. In *principle*, you cannot disregard the given, the necessity of causes above, beyond, beneath and around your will. What we experience as being our *will*, particularly when we let it roam uncontrolled - without an effort to understand ourselves, has deep roots in blind spots of the awareness. If you think like a physicist and include all causes, whatever you think and do, the smallest thing taking place, their causal chains and conditions imply the entire Universe. Then you are nothing.
 
 
-In spite of this, quot Spinoza, even a stone thrust would believe – if conscious – that it flies free [1a]. For we do not think like theorists of the absolute; for us being free means - in simple good sense - following our own biography and our own initiatives instead of being pushed, pulled and constrained.
+In spite of this, quot Spinoza, even a stone thrust would believe – if conscious – that it flies free<sup><a href="#reference-1a">1a</a></sup>. For we do not think like theorists of the absolute; for us being free means - in simple good sense - following our own biography and our own initiatives instead of being pushed, pulled and constrained.
 
 Still, there are other unforgiving limits - not from outside but in ourselves, because of ignoring so many possibilities. It appears that we want only what we are able to conceive. You want what you can want. Understanding and surpassing those limits is a powerful way to freedom. In fact, **what I imagine freedom as an art of navigation across causality** **and time**, **as** **trekking - not the backcountry but the planet** or as an "Odyssey"**,** finds and creates amazing freedom, by taking the initiative in myriads of choices...
 
@@ -44,7 +44,7 @@ You should not let other people tell you what freedom is for you, measure and de
 
 Still, superior to exercising all this, the freedom really yours, being your own master, is to master what you want by some criterion you chose higher than whim. Like your values and long term plans, for an example. This gives manifold, sustained freedom which is indeed yours; higher liberty that doing spontaneously whatever you fancy.
 
-*Negatively – and not less crucially - your freedom is not to have and suffer, not to do, not to let happen, not to become, not to be, what and who you do not want [2]. It is to have a protective space and time of safety around you, a right to say no or not to chose at all.*
+*Negatively – and not less crucially - your freedom is not to have and suffer, not to do, not to let happen, not to become, not to be, what and who you do not want<sup><a href="#reference-2">2</a></sup>. It is to have a protective space and time of safety around you, a right to say no or not to chose at all.*
 
 Actually, learning how to avoid what you do not want finds you more freedom that the triumphs by force.
 
@@ -75,7 +75,7 @@ The Lord inquired amazed of such excellence.
 
 The butcher put down his knife, straightened his back and answered in essence: “my secret is not in the skill but in the Way... As an apprentice, long ago, I used to see the whole ox and break my knife while hacking it... now my eyes see the cavities, the natural grain, the interstices between joints and ligaments, the way around the bones...
 
-…there is plenty of room for the knife to pass, I cut with my cleaver where there is nothing to resist and use up my blade, I do not need to sharpen it any more. I advance carefully and the lumps of flesh fall aside from the bone, by themselves..."* [3]
+…there is plenty of room for the knife to pass, I cut with my cleaver where there is nothing to resist and use up my blade, I do not need to sharpen it any more. I advance carefully and the lumps of flesh fall aside from the bone, by themselves..."*<sup><a href="#reference-3">3</a></sup>
 
 Retain this metaphor, it is a paradigm. It may help you for a lifetime.
 
@@ -110,14 +110,14 @@ Inner freedom – of good judgement, critical spirit and of imagination – draw
 
 As you chose aims and consider choices of interest to you, you can go forth to size up  how free you are in fact, in a given domain.
 
-Judging how free you are at a given time in your life is – *for each choice you consider important - to be aware of  what allows, enhances and hinders it; what you need to be free(d) from and “free to (undertake)..”, in order to establish hierarchy and priority, to do, obtain or become – as you chose and not otherwise* [4].
+Judging how free you are at a given time in your life is – *for each choice you consider important - to be aware of  what allows, enhances and hinders it; what you need to be free(d) from and “free to (undertake)..”, in order to establish hierarchy and priority, to do, obtain or become – as you chose and not otherwise*<sup><a href="#reference-4">4</a></sup>.
 
 
 **Freedom achieved inside will show outside**
 
 When you are watchful of what you need and want and aware of what choices there are for it, what prevents you to take those choices and what is needed to succeed them, you can work for your real-life freedom and claim your right to it. You can explain, justify, seek empowerment or find the opportunity to take it. With this attitude you will recognise what or who diminishes your freedom willed; is it yourself, lack of means, circumstances or other people?
 
-**In the same way as inner freedom is richness in the mind, your manifest, external freedom can be judged by the span of significant choices you can actually decide and make - without being harmed – about what you do [3] what you do not do and what you reject.**
+**In the same way as inner freedom is richness in the mind, your manifest, external freedom can be judged by the span of significant choices you can actually decide and make - without being harmed – about what you do<sup><a href="#reference-3-second">3</a></sup> what you do not do and what you reject.**
 
 For a start, and for a large part, previous to material action, *you are free in the world by the diversity of what you can express and communicate sincerely - or at least skilfully - to other people. A large part of the human action happens nowadays in the form of communication with other people.*
 
@@ -146,7 +146,7 @@ Freedom needs one to take initiative, but folks are unimaginative, snug and lazy
 
 Freedom consists in making choices, many choices. Do people really want so many choices?
 
-Who wants to be free? As Etienne de la Boétie wrote, we all, as crowds, suffer a fascination of voluntary servitude [4].
+Who wants to be free? As Etienne de la Boétie wrote, we all, as crowds, suffer a fascination of voluntary servitude<sup><a href="#reference-4-second">4</a></sup>.
 
 If you long for great freedom remember the Aesopian fable of the dog chained but fed and the wolf, proud and lonely, famished in the cold. It is the wolf who is free... at a cost.
 
@@ -159,30 +159,33 @@ Even for this minority of freedom-enthusiasts, it seems that most of us ignore a
 
 Higher, falling for systems of thinking and dogma, "ultimate ideals" proclaimed as infallible trap us into sheepish surrender rather than liberation. We are taken in, generation after generation, by the latest "ism".
 
-Coming back to daily life, many choices offered to us are framed; dice loaded with bias, thoroughly incomplete. Some are evil double-binds, like “Sophie’s Choice” [5]. Do not let yourself be cornered.  To be free, keep this advice in mind: **quite often, there is a choice of the choices themselves**. Do not let people tell you as they usually do: "The choice is this." but rather say: "[These are some choices; let’s see what other points of view there are.](/blog/your-freedom-is-often-limited-to-your-points-of-view)" [Higher, deeper, later, elsewhere, there are always more choices.](/the-n-plus-minus-one-principle-higher-wider-different.html)
+Coming back to daily life, many choices offered to us are framed; dice loaded with bias, thoroughly incomplete. Some are evil double-binds, like “Sophie’s Choice”<sup><a href="#reference-5">5</a></sup>. Do not let yourself be cornered.  To be free, keep this advice in mind: **quite often, there is a choice of the choices themselves**. Do not let people tell you as they usually do: "The choice is this." but rather say: "[These are some choices; let’s see what other points of view there are.](/blog/your-freedom-is-often-limited-to-your-points-of-view)" [Higher, deeper, later, elsewhere, there are always more choices.](/the-n-plus-minus-one-principle-higher-wider-different.html)
 
 Do not entrust others to decide what choices there are, **do not let other people choose the choices for you.**
 
 
 © 2011 - 2016 Ioan Tenner & Daniel Tenner (This is a complete re-write of "Freedom is the number of choices..." from 2011) Thanks to Djemâa Chraïti for many valuable observations to improve this text.
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-[1] James P. Carse, Finite and infinite Games, Free Press Macmillan, 1986
+---
 
-[1a] Spinoza, LETTRE XXIX. (O.P. : LXII ; C.A. : LVIII) p.59-60, in SPINOZA LETTRES, TRADUIT PAR E. SAISSET (Ed. 1842), http://www.spinozaetnous.org :
+## References
+
+<span id="reference-1">1.</span> James P. Carse, Finite and infinite Games, Free Press Macmillan, 1986
+
+<span id="reference-1a">1a.</span> Spinoza, LETTRE XXIX. (O.P. : LXII ; C.A. : LVIII) p.59-60, in SPINOZA LETTRES, TRADUIT PAR E. SAISSET (Ed. 1842), http://www.spinozaetnous.org :
 "Une pierre soumise à l’impulsion d’une cause extérieure en reçoit une certaine quantité de mouvement, en vertu de laquelle elle continue de se mouvoir … Concevez maintenant, je vous prie, que cette pierre, tandis qu’elle continue de se mouvoir, soit capable de penser, et de savoir qu’elle s’efforce, autant qu’elle peut, de continuer de se mouvoir. Il est clair qu’ayant ainsi conscience de son effort, et n’étant nullement indifférente au mouvement, elle se croira parfaitement libre et sera convaincue qu’il n’y a pas d’autre cause que sa volonté propre qui la fasse persévérer dans le mouvement. Voilà cette liberté humaine dont tous les hommes sont si fiers. Au fond, elle consiste en ce qu’ils connaissent leur appétit par la conscience, et ne connaissent pas les causes extérieures qui les déterminent. C’est ainsi que l’enfant s’imagine qu’il désire librement le lait qui le nourrit; s’il s’irrite, il se croit libre de chercher la vengeance ; s’il a peur, libre de s’enfuir. C’est encore ainsi que l’homme ivre est persuadé qu’il prononce en pleine liberté d’esprit ces mêmes paroles qu’il voudrait bien retirer ensuite quand il est redevenu lui-même; que l’homme en délire, le bavard, l’enfant et autres personnes de cette sorte sont convaincus qu’ils parlent d’après une libre décision de leur esprit, et non par un aveugle emportement." pp 59-60
 
-[2] To understand negative and positive freedom, a different clustering and main reference is Berlin, I. (1958) “Two Concepts of Liberty.” In Isaiah Berlin Four Essays on Liberty. Oxford University Press, Oxford, 1969
+<span id="reference-2">2.</span> To understand negative and positive freedom, a different clustering and main reference is Berlin, I. (1958) “Two Concepts of Liberty.” In Isaiah Berlin Four Essays on Liberty. Oxford University Press, Oxford, 1969
 
-[3] After Mair, V. H., Wandering on the Way, Early Taoist tales and Parables of Quang Tzu, Bantham Books, N.Y., 1994, pp 26-27
+<span id="reference-3">3.</span> After Mair, V. H., Wandering on the Way, Early Taoist tales and Parables of Quang Tzu, Bantham Books, N.Y., 1994, pp 26-27
 
-[4] The “triadic” description of freedom as something precise and intelligible is proposed  in MacCallum, Jr., Gerald, C., Negative and Positive Freedom, The Philosophical Review,  Volume 76, Issue 3 (Jul.,  1967), 312-334. : "...freedom is thus always of something (an agent or agents), from something, to do, not do, become, or not become something; it is a triadic relation. Taking the format “x is (is not) free from y to do (not do, become, not become) z,” x ranges over  agents, y ranges over such “preventing conditions” as constraints, restrictions, interferences, and barriers, and z ranges over actions or conditions of character or circumstance." p.314
+<span id="reference-4">4.</span> The “triadic” description of freedom as something precise and intelligible is proposed  in MacCallum, Jr., Gerald, C., Negative and Positive Freedom, The Philosophical Review,  Volume 76, Issue 3 (Jul.,  1967), 312-334. : "...freedom is thus always of something (an agent or agents), from something, to do, not do, become, or not become something; it is a triadic relation. Taking the format “x is (is not) free from y to do (not do, become, not become) z,” x ranges over  agents, y ranges over such “preventing conditions” as constraints, restrictions, interferences, and barriers, and z ranges over actions or conditions of character or circumstance." p.314
 
-[3] This common-sense, qualitative “measure” of choices, shows individual freedom lived, meagre or rich at a given moment. I prefer it to accepting the passive explanation of freedom as « the understanding of necessity » or the elusive freedom as “free will” or some mad dream, free from causality, free to do whatever. And definitely, freedom lived by the individual need not conform entirely to the notions of freedom defined by philosophers and politicians; it should rather seek to question them in the name of common sense and human well being.
+<span id="reference-3-second">3.</span> This common-sense, qualitative “measure” of choices, shows individual freedom lived, meagre or rich at a given moment. I prefer it to accepting the passive explanation of freedom as « the understanding of necessity » or the elusive freedom as “free will” or some mad dream, free from causality, free to do whatever. And definitely, freedom lived by the individual need not conform entirely to the notions of freedom defined by philosophers and politicians; it should rather seek to question them in the name of common sense and human well being.
 
-[4] Etienne de la Boétie, Discours de la Servitude Volontaire, 1574
+<span id="reference-4-second">4.</span> Etienne de la Boétie, Discours de la Servitude Volontaire, 1574
 
-[5] IMDB "Sophie's Choice" (1982) Director: Alan J. Pakula, based on the novel by William Styron 1979
+<span id="reference-5">5.</span> IMDB "Sophie's Choice" (1982) Director: Alan J. Pakula, based on the novel by William Styron 1979
 
 
 \*Picture:  The thinker's brain after Rodin's (CC BY 4.0) Bill, Sanderson, 1997 Wellcome Images

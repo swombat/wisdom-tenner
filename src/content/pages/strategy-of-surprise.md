@@ -34,7 +34,7 @@ Modern schooling is about what was known before, what can be measured and forese
 
 I claim that we can do much better: certainly,***we can prepare against surprise, but also for surprise and we can even devise the surprise ourselves**.*
 
-James Carse pointed at the solution some time ago: "*To be prepared against surprise is to be trained. To be prepared for surprise is to be educated.*" [1]
+James Carse pointed at the solution some time ago: "*To be prepared against surprise is to be trained. To be prepared for surprise is to be educated.*" <sup><a href="#reference-1">1</a></sup>
 
                                                                                                                       \*
 
@@ -62,7 +62,7 @@ The worst I saw in fighting surprise is people resolving and planning in detail 
 
 This is - it seems - a samurai approach that reads very much like my favourite Charles the Bold's resilience adage adapted to robots: “*It is not necessary to hope in order to undertake, nor to succeed in order to persevere*.”
 
-According to the Bushido, the samurai wakes up in the morning, cleans himself and his sword carefully, dresses his best garment and says, “This is the day when I will die”. With these words, all metaphysical hesitation is ended for the day. One is ready for the worst. When suddenly attacked, the samurai will “function” optimally following his well-defined duty. He knows in advance what to observe and do promptly. It will be attack by one, two, three or many. It will be with slashing, stabbing, burning, striking and so on. It must be frontal, lateral, from behind, downwards, on the low line, waistline, and chest or head level. He does not have to win or survive, just to do the right thing. No surprise, do your duty and your best, promptly, with perfect positions, riposte and attack. [2]
+According to the Bushido, the samurai wakes up in the morning, cleans himself and his sword carefully, dresses his best garment and says, “This is the day when I will die”. With these words, all metaphysical hesitation is ended for the day. One is ready for the worst. When suddenly attacked, the samurai will “function” optimally following his well-defined duty. He knows in advance what to observe and do promptly. It will be attack by one, two, three or many. It will be with slashing, stabbing, burning, striking and so on. It must be frontal, lateral, from behind, downwards, on the low line, waistline, and chest or head level. He does not have to win or survive, just to do the right thing. No surprise, do your duty and your best, promptly, with perfect positions, riposte and attack. <sup><a href="#reference-2">2</a></sup>
 
 Such may be a way to live in adverse times, if your values and your work are worth to you more than your life. Luckily, there are less destructive stratagems against the unexpected.
 
@@ -222,7 +222,7 @@ The son of a thief saw his father growing older and decided to start helping him
 
 The old thief took him the same night to rob a rich house.
 
-Father cut a hole in the fence and they tiptoed into the house. He opened a large chest and pointed his son to go inside and look for jewels. As soon as the young man got in, the thief shut the lid, locked it, and left, throwing a stone in the courtyard to wake up the family while he quietly slipped away through the fence. The people of the house lighted candles but found nothing. The son froze frightened, confined in the chest. After a while, as his heartbeat decreased but his despair grew, he had an idea. He scratched the wood to imitate the gnawing of a mouse. The family told a maid to take a candle and look into the chest. Once the lid unlocked the captive leaped out, blew out the light and fled. Everybody caught arms and ran after him. The boy ran for his life. Through the bushes, the party was getting closer. Then he saw a well. He threw in a boulder and hid in the thicket. As his hunters lost time to fish out his drowned body the boy crawled away and got safely to his house. His father looked at him with curiosity and asked him how he got off. “Why did you act so cruelly?” reproached the son. “Well my son, isn’t this what you wanted? Here you are, now you learned the art of burglary.”[3]
+Father cut a hole in the fence and they tiptoed into the house. He opened a large chest and pointed his son to go inside and look for jewels. As soon as the young man got in, the thief shut the lid, locked it, and left, throwing a stone in the courtyard to wake up the family while he quietly slipped away through the fence. The people of the house lighted candles but found nothing. The son froze frightened, confined in the chest. After a while, as his heartbeat decreased but his despair grew, he had an idea. He scratched the wood to imitate the gnawing of a mouse. The family told a maid to take a candle and look into the chest. Once the lid unlocked the captive leaped out, blew out the light and fled. Everybody caught arms and ran after him. The boy ran for his life. Through the bushes, the party was getting closer. Then he saw a well. He threw in a boulder and hid in the thicket. As his hunters lost time to fish out his drowned body the boy crawled away and got safely to his house. His father looked at him with curiosity and asked him how he got off. “Why did you act so cruelly?” reproached the son. “Well my son, isn’t this what you wanted? Here you are, now you learned the art of burglary.”<sup><a href="#reference-3">3</a></sup>
 
 Develop a style and collect a number of skilled tactics, ready to use. In your work and among people, set up organization structures and roles, “fire-fighters” ready for response and management of surprise. Have some light cavalry ready and empowered.
 
@@ -238,7 +238,7 @@ What counts most and prepares you best to meet surprise is to be clear in your m
 
 When he water rises, so does the boat.
 
-"Calm is nothing more than being prepared for anything, and so when it does come there is no shock at all." [3a]
+"Calm is nothing more than being prepared for anything, and so when it does come there is no shock at all." <sup><a href="#reference-3a">3a</a></sup>
 
                                                                                          \*
 
@@ -273,7 +273,7 @@ On the contrary, you may want to produce surprise to seize initiative, to unhors
 
 There are many simple ways to surprise, even my dog Cash knows some, when she jumps into the grass to scare and to rise the hidden mice. Sudden more or less of the same, whatever contrary to expectations, a louder noise, something to stumble upon, a hasty turn will do. However, producing surprise can be a higher order matter of strategy.
 
-My recipe is this: to surprise people, start suddenly where they are not, where their mind did not reach.  It is probably the meaning of Sun-Tzu’s maxim: “To be certain to take what you attack, is to attack a place the enemy does not protect.” [4]
+My recipe is this: to surprise people, start suddenly where they are not, where their mind did not reach.  It is probably the meaning of Sun-Tzu’s maxim: “To be certain to take what you attack, is to attack a place the enemy does not protect.” <sup><a href="#reference-4">4</a></sup>
 
 ---
 
@@ -284,7 +284,7 @@ My recipe is this: to surprise people, start suddenly where they are not, where 
 In order to surprise, break rules and jump out of usual patterns. Make new rules! Trespass! Change frames!
 
 
-Remember the Norbert Wiener anecdote about how a mongoose surprises the cobra: first establish a regular pattern of “dance”, and then, when the pattern is instituted, jump suddenly out of the routine [5].
+Remember the Norbert Wiener anecdote about how a mongoose surprises the cobra: first establish a regular pattern of “dance”, and then, when the pattern is instituted, jump suddenly out of the routine <sup><a href="#reference-5">5</a></sup>.
 
 ---
 
@@ -314,35 +314,35 @@ Interrupt and leave something unfinished. All this guarantees surprise.
 
 Surprise is the substance of all strategies. Having the initiative of change is a strategic advantage. In one way or another all strategies work to prevent, steer or originate unexpected change.
 
-To quote from a previous essay of mine [6], “The subject of all strategies is change. When we look at examples of strategies in history, games and daily life, we find one thing in common in all these: thriving to control what will occur. Try to find something that we want to control and which is not the course of change - "what we will do and what will happen". If you scratch the surface, the subject of any strategy is Change...
+To quote from a previous essay of mine <sup><a href="#reference-6">6</a></sup>, “The subject of all strategies is change. When we look at examples of strategies in history, games and daily life, we find one thing in common in all these: thriving to control what will occur. Try to find something that we want to control and which is not the course of change - "what we will do and what will happen". If you scratch the surface, the subject of any strategy is Change...
 
 In conflict or competition, some want to carry through the expected while keeping out the unexpected. Others want to catch their enemies unawares with the unexpected.
 
 The deepest common denominator in all "strategic" enterprises - military, business, scientific or personal - is to avoid, prevent, exploit or bring unexpected change. I would redefine Strategy as the effort to manage the course of change. Strategy is a form of creative thinking - intelligent will, opening unexpected choices. The specific difference that makes thinking strategic is systematic wider view, pragmatism and creative freedom in rule breaking and making. Creative strategy adds to logical analysis and planning the ability to consider the unknown and create that, which was not given.
 
-Creating unanticipated change includes winning against competitors or adversary players yet it is much wider in scope. Pioneers, inventors, artists and thinkers, some of the most influential personalities in history, wander and surprise the world. Some people are strategic in changing the course of history. They invent new objects and new meaning and add their creations to the world we live in. As Napoleon liked to say, "the greatest improvisation of the human mind is that which gives existence to the nonexistence" [7]. This is a strategy of surprise, indeed.”
+Creating unanticipated change includes winning against competitors or adversary players yet it is much wider in scope. Pioneers, inventors, artists and thinkers, some of the most influential personalities in history, wander and surprise the world. Some people are strategic in changing the course of history. They invent new objects and new meaning and add their creations to the world we live in. As Napoleon liked to say, "the greatest improvisation of the human mind is that which gives existence to the nonexistence" <sup><a href="#reference-7">7</a></sup>. This is a strategy of surprise, indeed.”
 
 
-                                                                                                                                   © 2011, 2012  Ioan Tenner & Daniel Tenner
+© 2011, 2012  Ioan Tenner & Daniel Tenner
 
 ---
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+## References
 
-[1] Carse, J.P., “Finite and Infinite Games”, The Free Press, New York, 1986
+<span id="reference-1">1.</span> Carse, J.P., “Finite and Infinite Games”, The Free Press, New York, 1986
 
-[2]( After Yamamoto Tsunetomo, Hagakure -The Way of the Samurai ...)
+<span id="reference-2">2.</span> ( After Yamamoto Tsunetomo, Hagakure -The Way of the Samurai ...)
 
-[3] Suzuki, Daisetz,  Zen and Japanese Buddhism, Japan Travel Bureau, Tokyo, 1973, pp. 66-67
+<span id="reference-3">3.</span> Suzuki, Daisetz,  Zen and Japanese Buddhism, Japan Travel Bureau, Tokyo, 1973, pp. 66-67
 
-[3a] Thomas Mann, Joseph and His Brothers, Alfred A. Knopf, New York.., 2005, p. 1118
+<span id="reference-3a">3a.</span> Thomas Mann, Joseph and His Brothers, Alfred A. Knopf, New York.., 2005, p. 1118
 
-[4] Sun Tzu, The Art of War, tr, Griffith S.B., Oxford U.P., 1971, p 96
+<span id="reference-4">4.</span> Sun Tzu, The Art of War, tr, Griffith S.B., Oxford U.P., 1971, p 96
 
-[5] Wiener Norbert, Cybernetics, MIT Press, 1971, p.174 (inspired by Kipling’s Rikky-Tikky Tavi)
+<span id="reference-5">5.</span> Wiener Norbert, Cybernetics, MIT Press, 1971, p.174 (inspired by Kipling’s Rikky-Tikky Tavi)
 
-[6] Strategy. The Art of the General, 1997. This essay, written in 1997 was not published and I lost everything but my notes. It was a time when I was surprised.
+<span id="reference-6">6.</span> Strategy. The Art of the General, 1997. This essay, written in 1997 was not published and I lost everything but my notes. It was a time when I was surprised.
 
-[7] Napoleon, conversation in the early 1800's, quoted in Christopher Harold, ed., The Mind of Napoleon, 1955, cf. Tsouras, P., G., The Book of Military Quotations, Zenith Press, St. Paul 2005 p. 279
+<span id="reference-7">7.</span> Napoleon, conversation in the early 1800's, quoted in Christopher Harold, ed., The Mind of Napoleon, 1955, cf. Tsouras, P., G., The Book of Military Quotations, Zenith Press, St. Paul 2005 p. 279
 The whole quote is: Military science consists in first calculating all the possibilities accurately and then in making an almost mathematically exact allowance for accident. It is on this point that one must make no
 mistake; a decimal more or less may alter everything. Now. this apportioning of knowledge and accident can take place only in the head of a genius, for without it there can be no creation - and surely the greatest improvisation of the human mind is that which gives existence to the nonexistent. Accident thus always remains a mystery to mediocre minds and becomes reality for superior men.

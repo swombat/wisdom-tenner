@@ -71,7 +71,7 @@ In short; *friendly criticism* would end with help;
 
 Friendly criticism is willing to give caring advice not an X-ray. It is emotionally intelligent. The critique takes openly the side of the person; to forewarn, to protect, to improve, to encourage and to help succeed. You, the critic, “load for your listener to win”. For this you must come timely, doable and acceptable.
 
-You do not *analyse* a friend just to show things as they are from an arm's length of criteria and values, you intervene and take risk with truth sometime unpleasant. The Greeks called this frank advice *parrhesia\**. Friendly criticism allows sincerity on both sides and counts on it. This also includes an obligation to tell the one you care for the important things nobody else would take the risk to say.
+You do not *analyse* a friend just to show things as they are from an arm's length of criteria and values, you intervene and take risk with truth sometime unpleasant. The Greeks called this frank advice *parrhesia*<sup><a href="#reference-criticism-star">&#42;</a></sup>. Friendly criticism allows sincerity on both sides and counts on it. This also includes an obligation to tell the one you care for the important things nobody else would take the risk to say.
 
 Helpful critique offers surprising ideas meant to wake one up and change the situation, maybe stop something or start something completely new. Instead of being non-involvedly objective, just seing things as they are, your critique *makes understand otherwise* and thus alters its subject and the person criticised; it may show  or propose new meaning and unexpected consequences, wider perspective, new frame; the critic and the criticised seek together more choice and new possibilities; you give advice about what should be and what not; you counsel what to do or to stop doing and also how to do it; This is bespoke work for the wise.
 
@@ -152,7 +152,7 @@ I ask many questions. (Questions instead of ready-made answers make people feel 
 
 **Factual criticism** analyses and evaluates. Objective (or **Indifferent towards the person)**as I chose to call it, it is insensitive to persons: It serves some discipline placed above persons, a wider, higher and abstract ideal or practical goal – truth, beauty, religion or justice, profit, excellence, perfection... so that it has no friends...
 
-In philosophic terms an objective critique of truth is meant to evaluate the consistency of a content and its truth to hard fact.  In practice, a multitude of "objective" critiques are meant to assess, to correct, to perfect, to redress and bring to task, to do everything towards various criteria of precision, beauty, excellence, usefulness, profit or success. Those criteria are taken for granted and "objective". With that given purpose they are supposed to see and show things as they are, with no fantasy or bias. Impersonal, such *feedback* and comment is supposed to be rational and sincere. It is, as Kant defined critique " a free and public examination" \*\*
+In philosophic terms an objective critique of truth is meant to evaluate the consistency of a content and its truth to hard fact.  In practice, a multitude of "objective" critiques are meant to assess, to correct, to perfect, to redress and bring to task, to do everything towards various criteria of precision, beauty, excellence, usefulness, profit or success. Those criteria are taken for granted and "objective". With that given purpose they are supposed to see and show things as they are, with no fantasy or bias. Impersonal, such *feedback* and comment is supposed to be rational and sincere. It is, as Kant defined critique " a free and public examination"<sup><a href="#reference-criticism-double-star">&#42;&#42;</a></sup>
 
 Such objective, businesslike critique does what is needed, nothing personal. But it is not excused from following civilized rules of relationship and concluding in useful solutions, less you are justified to question how "objective" its purpose actually is.
 
@@ -198,7 +198,7 @@ Acknowledge and sum up in the end what you understood, explain what you find imp
 
 Try to establish a plan of solutions and of improvements, ideally some clear criteria that will prove that progress was made. Ask for help when that is adequate. Do not let yourself be left alone with oversized improvement to achieve without means or support.
 
-Thank for the critique when it is polite. Good manners are essential with “impersonal” criticism. As philosopher D’Alembert wrote: « If the critique is fair and polite, you owe for it thanks and deference, if it is fair without tact, it merits deference without thanks ; if it is offensive and unjust, keep silent and forget it.” [1]
+Thank for the critique when it is polite. Good manners are essential with “impersonal” criticism. As philosopher D’Alembert wrote: « If the critique is fair and polite, you owe for it thanks and deference, if it is fair without tact, it merits deference without thanks ; if it is offensive and unjust, keep silent and forget it.”<sup><a href="#reference-criticism-1">1</a></sup>
 
 
                                                                                                                                                                    \*
@@ -240,7 +240,7 @@ What hostile criticism wants to avoid is being of any help.
 
 ---
 
-Handle **hostile criticism received** with cool firm hands in appropriate gloves. Paradoxically, you can profit from it. As Baltasar Gracian says so well “Enemies are of more use to the wise man than friends are to the fool. Malice is wont to level mountains of difficulties, upon the scaling of which goodwill would hesitate to embark. Many owe their greatness to their malicious critics." [2]
+Handle **hostile criticism received** with cool firm hands in appropriate gloves. Paradoxically, you can profit from it. As Baltasar Gracian says so well “Enemies are of more use to the wise man than friends are to the fool. Malice is wont to level mountains of difficulties, upon the scaling of which goodwill would hesitate to embark. Many owe their greatness to their malicious critics."<sup><a href="#reference-criticism-2">2</a></sup>
 
 An unpleasant sarcastic remark may warn you of weakness or fear being present among your critics. Therefore, listen attentively, with ears risen and eyes open, from beginning to end. Use the event to detect vulnerability; yours and the adversary's. You could do something about those soft spots, weaknesses and fears.
 
@@ -266,7 +266,7 @@ Of course, at times, hostile criticism is real stoning starting actual aggressio
 
 **When you practice hostile criticism** I assume that you are justified to do such a nasty thing fit for the weaker and the unfree, because of facing an asymmetric, overbearing, oppressive force. You must defend something legitimate that is threatened and punish evil, cross iron with a bad foe stronger than you. War may justify hostile critique and lying to the enemy, as it involves all kinds of aggression and cheating. It is ugly business. In such a war you use the Arts of War.
 
-The worst thing would be to do such critique irresponsibly or mindlessly, for trifles. You must know what you do. Remember that *a gentleman is someone who would never offend someone by mistake* [3]. Remember also that soon, you become what you do.
+The worst thing would be to do such critique irresponsibly or mindlessly, for trifles. You must know what you do. Remember that *a gentleman is someone who would never offend someone by mistake*<sup><a href="#reference-criticism-3">3</a></sup>. Remember also that soon, you become what you do.
 
 The first rule I found useful in practising hostile criticism in a corrupt environment is never to underestimate or despise your enemy; to vanquish you gain advantage when you first observe and respect, understand and identify with the mind and feeling of the foe. Hate and fury are feeble dispositions for effective fight. Exposing the wicked is a plate to prepare with care and to serve cold. It must also be done with proportionate measure and mercy, with some dignity, lest *you* will come out soiled and depraved.
 
@@ -287,21 +287,22 @@ My own elegant preference of hostile critique is to wait patiently by the rivers
 Taking a higher view, I prefer to *de-construct* the edifice of adversary thinking, beliefs and organisation, meaning that I consider carefully its basic assumptions, their origins and discrepancies and find out their deep weaknesses and faults - the possible sources of their undoing... But this is the subtler critique of the professional consultant, a subject difficult to resume in a few words...
 
 
-                                                                                                                   © 2011, 2012  Ioan Tenner & Daniel Tenner
+© 2011, 2012  Ioan Tenner & Daniel Tenner
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-References
+---
+
+## References
 
 
-\* cf Foucault, Michel, Discourse and Truth - The Problematization of Parrhesia, Berkeley, 1983
+<span id="reference-criticism-star">&#42;</span> cf Foucault, Michel, Discourse and Truth - The Problematization of Parrhesia, Berkeley, 1983
 
-\*\* Kant, Immanuel, Critique of Pure Reason, Ist ed Introduction: "eine freie und öffentliche Prüfung"
+<span id="reference-criticism-double-star">&#42;&#42;</span> Kant, Immanuel, Critique of Pure Reason, Ist ed Introduction: "eine freie und öffentliche Prüfung"
 
-[1] « Si la critique est juste et pleine d'égards, vous lui devez des remercîments et de la déférence ; si elle est juste sans égards, de la déférence sans remercîments ; si elle est outrageante et injuste, le silence et l'oubli »  D'Alembert. Apologie de l'étude, Œuvres, t. IV, p. 224, cf. LITTRE.
+<span id="reference-criticism-1">1.</span> « Si la critique est juste et pleine d'égards, vous lui devez des remercîments et de la déférence ; si elle est juste sans égards, de la déférence sans remercîments ; si elle est outrageante et injuste, le silence et l'oubli »  D'Alembert. Apologie de l'étude, Œuvres, t. IV, p. 224, cf. LITTRE.
 
-[2] Max 84, The Oracle, A Manual of the Art of Discretion, Baltasar Gracian, Translated by Walton L.B.  J. M. Dent & Sons LTD, London, 1953
+<span id="reference-criticism-2">2.</span> Max 84, The Oracle, A Manual of the Art of Discretion, Baltasar Gracian, Translated by Walton L.B.  J. M. Dent & Sons LTD, London, 1953
 
-[3] Oscar Wilde: “A gentleman is one who never hurts anyone's feelings... unintentionally.” The Routledge dictionary of quotations, Robert Andrews, Routledge, 1987 (three dots added)
+<span id="reference-criticism-3">3.</span> Oscar Wilde: “A gentleman is one who never hurts anyone's feelings... unintentionally.” The Routledge dictionary of quotations, Robert Andrews, Routledge, 1987 (three dots added)
 
 ![Picture](/assets/uploads/3/4/4/7/3447575/published/hedidit-tr.png)
 
@@ -330,7 +331,7 @@ Critical thinking carries inevitably a grain of rebellion against authority and 
 
 The root of our critical thinking is a spur from our critical sense - an attitude, a disposition, an instinct. Critical sense roams as orderly as storm. It takes liberty to approve or reject, and proceeds to undo or to support, rationally or irrationally, often because so we please or itch. It may rise against justified belief, repeal what everybody admires or defend that which everyone around us disapproves. We have a right to differ. We own the right to select out as we select in, to shun or prefer, to contest and to dream away. **We have the mental right to depart from what is; even when the present is faultless.** You can be disapproving without being right or proving that you are right. This defiance is a reaction of life, of the “me”, not a syllogism.
 
-Live critical thinking uses two measures “deux poids, deux mesures” [1], not one: besides testing, sooner or later, against reality, standards and other people’s views, it is also testing things against us: our interests, our preferences, our understanding and even the most obscure of our feelings.
+Live critical thinking uses two measures “deux poids, deux mesures”<sup><a href="#reference-thinking-1">1</a></sup>, not one: besides testing, sooner or later, against reality, standards and other people’s views, it is also testing things against us: our interests, our preferences, our understanding and even the most obscure of our feelings.
 
                                                                                                                   \*
 **First disobedient, next reasonable**
@@ -345,7 +346,7 @@ Your critical thinking is a mixture of free dreaming and reasoning. It happens i
 
                                                                                                                 \*
 
-However, if we are not mad, **we become accountable, morally and logically, for the conclusions we make ours to keep and when thoughts come out in words and deeds.** **When we cast our criticism among people we must be reasonable, moderate and constructive as thoroughly as we were anarchic inside the crucible of our mind.** To paraphrase the common place of the notorious Dr Johnson, we may follow Fancy for our guide but must take Reason as our companion. [2]
+However, if we are not mad, **we become accountable, morally and logically, for the conclusions we make ours to keep and when thoughts come out in words and deeds.** **When we cast our criticism among people we must be reasonable, moderate and constructive as thoroughly as we were anarchic inside the crucible of our mind.** To paraphrase the common place of the notorious Dr Johnson, we may follow Fancy for our guide but must take Reason as our companion.<sup><a href="#reference-thinking-2">2</a></sup>
 
                                                                                                                 \*
 
@@ -379,9 +380,9 @@ I hope not to be misunderstood: good, reasonable judgement follows necessarily a
 
 **Critical thinking starts in uprising but it should not end in rebellion.**
 
-Self examining comes next, to make you master, not slave, of your own critical reaction. Now, to free your deliberation and not to be blinded by passion or wishful thinking you need to rise above yourself, above your critical drive, to become well aware, from above, which is your point of view [3], what moved you to be critical, and if you speak, why you speak and what you want to achieve; otherwise, your mental criticism is like the buzzing of flies.
+Self examining comes next, to make you master, not slave, of your own critical reaction. Now, to free your deliberation and not to be blinded by passion or wishful thinking you need to rise above yourself, above your critical drive, to become well aware, from above, which is your point of view<sup><a href="#reference-thinking-3">3</a></sup>, what moved you to be critical, and if you speak, why you speak and what you want to achieve; otherwise, your mental criticism is like the buzzing of flies.
 
-Now, when you  come forth to formulate arguments and speak, there is usage and canons of criticism - friendly, objective or hostile - to respect [4]. Now you censor. It is insane to practice all we imagine and feel and it is boorish to punish people with our freedom to think; politeness and prudence preserve from harm!
+Now, when you  come forth to formulate arguments and speak, there is usage and canons of criticism - friendly, objective or hostile - to respect<sup><a href="#reference-thinking-4">4</a></sup>. Now you censor. It is insane to practice all we imagine and feel and it is boorish to punish people with our freedom to think; politeness and prudence preserve from harm!
 
 **My view of critical thinking values and includes as you can observe reality check, logic and good scientific method, all the good advice of the "critical thinking" books, but without being reduced to them.** It is much larger in scope.
 
@@ -395,16 +396,18 @@ PS: Of course, a flaw weakens my view presented here; it is not foolproof.
 
 **Who likes chaos? But we need this dark starry space of the critical spirit to conceive the newness which we later analyse and prove and, maybe, make come true. Where there is nothing born and no sign of pregnancy even the midwifery of Socrates will educate nothing.**
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
+
+## References
 
 
-[1] Deuteronomy. 25:13-14 and Proverbs 20:10
+<span id="reference-thinking-1">1.</span> Deuteronomy. 25:13-14 and Proverbs 20:10
 
-[2] The original said “We may take Fancy for a companion, but must follow Reason as our guide.” —DR. SAMUEL JOHNSON, letter to James Boswell in: Boswell James, The life of Samuel Johnson..., vol. 1, Carter, Hendee and Co, Boston, 1832
+<span id="reference-thinking-2">2.</span> The original said “We may take Fancy for a companion, but must follow Reason as our guide.” —DR. SAMUEL JOHNSON, letter to James Boswell in: Boswell James, The life of Samuel Johnson..., vol. 1, Carter, Hendee and Co, Boston, 1832
 
-[3] Gert J. J. Biesta and Geert Jan J.M. Stams, Critical Thinking and the Question of Critique..., Studies in Philosophy and Education 20: 57–74, 2001, Kluwer Academic Publishers
+<span id="reference-thinking-3">3.</span> Gert J. J. Biesta and Geert Jan J.M. Stams, Critical Thinking and the Question of Critique..., Studies in Philosophy and Education 20: 57–74, 2001, Kluwer Academic Publishers
 
-[4] McInerny, D. Q., Being Logical. A Guide to Good Thinking,
+<span id="reference-thinking-4">4.</span> McInerny, D. Q., Being Logical. A Guide to Good Thinking,
 Random House,  New York, 2004
 
 ---
