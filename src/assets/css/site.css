@@ -295,6 +295,26 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 560; color: var(--ink
   max-width: 100%;
   margin: 2.4rem auto;
 }
+/* Articles: expose existing alpha, without recolouring opaque pixels.
+   Exact allowlist is used only by Articles, not Thoughts or stories.
+   Do not extend this to photos, page scans, or opaque illustrations. */
+.prose--essay img:is(
+  [src="/assets/uploads/3/4/4/7/3447575/doubting-thomas-by-caravaggio-tr_orig.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/gaping-the-pill-tr_orig.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/no-evil-tr_orig.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/published/4b814473fcfc4caa9954da5a3aceef0e-tr.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/published/hedidit-tr.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/published/mongoose-meets-cobra-fb-ru-2018-tr.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/published/samurai-pintrest-tr.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/published/the-stoning-of-stephen-tr.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/published/tiger-to-attack-tr.png"],
+  [src="/assets/uploads/3/4/4/7/3447575/troja-horse-color-tr_orig.png"]
+) {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
 .prose figure img { margin: 0 auto; }
 .prose figcaption {
   max-width: 42rem;
