@@ -184,7 +184,7 @@ Last but not least; critical thinkers must have ideas. Where there is no sign of
 <span id="reference-star-1">1.</span> Take a typical example of how critical thinking is defined in the justification mode:
 "We  understand critical thinking to be purposeful, self-regulatory judgment which results  in interpretation, analysis,  evaluation, and  inference, as  well as the explanation  of   the evidential,  conceptual,  methodological,  criteriological, or contextual considerations upon which that judgment was based."(cf. Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction. The Delphi Report: Research findings and recommendations prepared for the American Philosophical Association. P. Facione, Project Director. ERIC Doc.No. ED315-423, 1990.) It seems to me that beyond the well thought goal to make all critical thinking objective and rational there is a blindness concerning the reality of the critical mind at work and its functions, personal and social; mainly to affirm something different and to change something.
 
-<span id="reference-star-2">2.</span> The question about critical thinkers is the author’s adaptation, not a verbatim quotation from Kierkegaard. Compare Jonathan Lear, A Case for Irony (Cambridge, MA: Harvard University Press, 2011), on Kierkegaard’s ironic questioning. An exact page in Lear has not been verified.
+<span id="reference-star-2">2.</span> The question about critical thinkers adapts Kierkegaard’s question about Christians in Christendom. See Jonathan Lear, *A Case for Irony* (Cambridge, MA: Harvard University Press, 2011).
 
 <span id="reference-1">3.</span> Deuteronomy. 25:13-14 and Proverbs 20:10
 

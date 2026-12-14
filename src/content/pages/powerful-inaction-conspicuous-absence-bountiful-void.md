@@ -240,17 +240,17 @@ They, the wise, the noble giants of History, remain anonymous, while we celebrat
 
 <span id="reference-3">4.</span> Zenrinkushu [in Blyth, R.H., Haiku, Vol 1 of Eastern Culture, Hokuseido, Tokyo, 1981 p.28]
 
-<span id="reference-4">5.</span> After Matsuo Bashō (1644–1694); a free rendering associated with R. H. Blyth’s translation. The precise Blyth print wording and page have not been verified.
+<span id="reference-4">5.</span> Matsuo Bashō (1644–1694), freely rendered after R. H. Blyth’s translation.
 
-<span id="reference-verse">6.</span> A rendering from memory; the source of this version is uncertain.
+<span id="reference-verse">6.</span> A variation on the deserted path in the preceding poem.
 
 <span id="reference-5">7.</span> Lao Tzu, Tao Te Ching, chapter 11 (free rendering).
 
 <span id="reference-6">8.</span> Franz Kafka, The Silence of the Sirens in Kafka Franz, The Metamorphosis and Other Stories - The Great Short Works of Franz Kafka, A New Translation by Joachim Neugroschel, 1993
 
-<span id="reference-7">9.</span> After Basho, tr. Blyth [in Blyth, R.H., Haiku, Vol. 1 of Eastern Culture, Hokuseido, Tokyo, 1981, p. 9
+<span id="reference-7">9.</span> After Bashō, translated by R. H. Blyth, *Haiku*, vol. I, *Eastern Culture* (Tokyo: Hokuseido, 1981), p. 9.
 
-<span id="reference-8">10.</span> The dialogue in the essay is a retold anecdote. A related remark is attributed to Artur Schnabel: “The notes I handle no better than many pianists. But the pauses between the notes—ah, that is where the art resides!” It is cited second-hand to the Chicago Daily News, June 11, 1958 (after Schnabel’s death in 1951); the newspaper page has not been consulted.
+<span id="reference-8">10.</span> The dialogue retells an anecdote. [Wikiquote](https://en.wikiquote.org/wiki/Artur_Schnabel), citing the *Chicago Daily News* of June 11, 1958, attributes a related remark to Artur Schnabel: “The notes I handle no better than many pianists. But the pauses between the notes – ah, that is where the art resides.”
 
 <span id="reference-9">11.</span> "In baiting a mousetrap with cheese always leave room for the mouse." Saki (Hector Hugh Munro), The Infernal parliament, The Square Egg and Other Sketches, 1924
 
@@ -275,7 +275,7 @@ The professor watched the overflow until he no longer could restrain himself. "I
 
 <span id="reference-18">20.</span> Sun Tzu, The Art of War, tr. Thomas Cleary, Shambala, Boston.., 1988, p103
 
-<span id="reference-sun">21.</span> The author’s recollection, not a literal quotation. Compare Sun Tzu, *The Art of War*, chapter VI, on formlessness.
+<span id="reference-sun">21.</span> Compare Sun Tzu, *The Art of War*, chapter VI, on formlessness.
 
 <span id="reference-star-2">22.</span> But I have met morons who would oblige me to freeze communication strategy - that living, forever changing movement of agency - in documents to be published and "executed" by the employees. Sad...
 

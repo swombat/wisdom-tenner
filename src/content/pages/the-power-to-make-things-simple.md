@@ -317,7 +317,7 @@ Cf Chipp HB, Seltz PH, Theories of modern art, Univ of California Press, Berkele
 
 <span id="reference-4">10.</span> Borges: “. . . In that Empire, the Art of Cartography attained such Perfection that the map of a single Province occupied the entirety of a City, and the map of the Empire, the entirety of a Province. In time, those Unconscionable Maps no longer satisfied, and the Cartographers Guilds struck a Map of the Empire whose size was that of the Empire, and which coincided point for point with it. The following Generations, who were not so fond of the Study of Cartography as their Forebears had been, saw that that vast Map was Useless, and not without some Pitilessness was it, that they delivered it up to the Inclemencies of Sun and Winters. In the Deserts of the West, still today, there are Tattered Ruins of that Map, inhabited by Animals and Beggars; in all the Land there is no other Relic of the Disciplines of Geography.” On Exactitude in Science, Suarez Miranda,Viajes de varones prudentes, Libro IV,Cap. XLV, Lerida, 1658, From Jorge Luis Borges, Collected Fictions, Translated by Andrew Hurley Copyright Penguin, 1999.
 
-<span id="reference-5">11.</span> Albert Einstein, “On Education” (1936), in Out of My Later Years (New York: Philosophical Library, 1950), p. 36. Einstein quotes an unnamed “wit”: “Education is that which remains, if one has forgotten everything he learned in school.” Attribution via secondary sources.
+<span id="reference-5">11.</span> “Education is that which remains, if one has forgotten everything he learned in school.” Attributed to an unnamed “wit” by Albert Einstein in “On Education” (1936), collected in *Out of My Later Years* (New York: Philosophical Library, 1950), p. 36.
 
 <span id="reference-5a">12.</span> Nicolas Boileau-Despréaux De L'Art poétique (1674) Canto I, l. 153. :
 "Whatever is well conceived is clearly said,
@@ -327,7 +327,7 @@ And the words to say it flow with ease."
 
 <span id="reference-sessions">14.</span> An echo of Roger Sessions’s 1950 paraphrase of Einstein. Compare Einstein’s 1933 Spencer Lecture, “On the Method of Theoretical Physics.”
 
-<span id="reference-7">15.</span> Free rendering associated here with Ephrem’s thought; compare Kees den Biesen, Simple and Bold: Ephrem’s Art of Symbolic Thought (Gorgias Press, 2006). The precise passage and English wording have not been checked against the print page.
+<span id="reference-7">15.</span> A free rendering of a thought associated with Ephrem. Compare Kees den Biesen, *Simple and Bold: Ephrem’s Art of Symbolic Thought* (Gorgias Press, 2006).
 
 
 ---

@@ -297,11 +297,11 @@ Creating unanticipated change includes winning against competitors or adversary 
 
 <span id="reference-1">1.</span> Carse, J.P., “Finite and Infinite Games”, The Free Press, New York, 1986
 
-<span id="reference-Q1">2.</span> Adapted saying, attributed to Saadi in secondary references citing Idries Shah, The Sufis (Doubleday, 1964), p. 192. The wording is not a direct translation from Persian.
+<span id="reference-Q1">2.</span> Adapted from a saying attributed to Saadi. [Wikiquote](https://en.wikiquote.org/wiki/Saadi), citing Idries Shah, *The Sufis* (Doubleday, 1964), p. 192, gives this version: “Deep in the sea are riches beyond compare. But if you seek safety, it is on the shore.”
 
-<span id="reference-2">3.</span> Retold after Yamamoto Tsunetomo, Hagakure, on the samurai’s daily meditation on death; not presented as a verbatim extract from a verified translation.
+<span id="reference-2">3.</span> Retold after Yamamoto Tsunetomo, *Hagakure*, on the samurai’s daily meditation on death.
 
-<span id="reference-3">4.</span> Retold after Daisetz T. Suzuki, Zen and Japanese Buddhism (Japan Travel Bureau, Tokyo, 1973), pp. 66–67. The edition and page numbers are unconfirmed.
+<span id="reference-3">4.</span> Retold after Daisetz T. Suzuki, *Zen and Japanese Buddhism*.
 
 <span id="reference-3a">5.</span> Thomas Mann, Joseph and His Brothers, Alfred A. Knopf, New York.., 2005, p. 1118
 
@@ -311,6 +311,7 @@ Creating unanticipated change includes winning against competitors or adversary 
 
 <span id="reference-6">8.</span> Strategy. The Art of the General, 1997. This essay, written in 1997 was not published and I lost everything but my notes. It was a time when I was surprised.
 
-<span id="reference-7">9.</span> Napoleon, conversation in the early 1800's, quoted in J. Christopher Herold, ed., The Mind of Napoleon, 1955, cf. Tsouras, P., G., The Book of Military Quotations, Zenith Press, St. Paul 2005 p. 279. The attribution is reported, not independently confirmed.
-The whole quote is: Military science consists in first calculating all the possibilities accurately and then in making an almost mathematically exact allowance for accident. It is on this point that one must make no
+<span id="reference-7">9.</span> Attributed to Napoleon. Compare J. Christopher Herold, ed., *The Mind of Napoleon* (1955), and P. G. Tsouras, *The Book of Military Quotations* (St. Paul: Zenith Press, 2005), p. 279.
+
+The longer passage reads: Military science consists in first calculating all the possibilities accurately and then in making an almost mathematically exact allowance for accident. It is on this point that one must make no
 mistake; a decimal more or less may alter everything. Now. this apportioning of knowledge and accident can take place only in the head of a genius, for without it there can be no creation - and surely the greatest improvisation of the human mind is that which gives existence to the nonexistent. Accident thus always remains a mystery to mediocre minds and becomes reality for superior men.
