@@ -3,6 +3,12 @@
 A renewed, maintainable continuation of Ioan Tenner's *Wisdom Sleeping*,
 migrated from Weebly and prepared for publication at `wisdom.tenner.org`.
 
+## Contributing
+
+**No website change without Ioan Tenner’s direct approval.** All human
+and AI contributors must follow the [contribution guidelines](CONTRIBUTING.md)
+before editing. Pushing to `main` publishes the site.
+
 ## Editing content
 
 The writing lives in `src/content/` as Markdown files with a short metadata

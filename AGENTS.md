@@ -1,5 +1,9 @@
 # Maintenance guide for agents
 
+**Stop before editing: no website change without Ioan Tenner’s direct
+approval.** Read and follow [CONTRIBUTING.md](CONTRIBUTING.md) first.
+These maintenance instructions do not grant permission to change the site.
+
 This repository is the maintainable source for **Human Wisdom — made simple**,
 a renewed continuation of Ioan Tenner's *Wisdom Sleeping*.
 
